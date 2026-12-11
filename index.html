@@ -211,7 +211,7 @@ let S = null, step = 0, paused = false;
 
 function kpis(s) {
   const st = s.settings || {}, start = st.starting_capital || 500;
-  const days = Math.max(0, (Date.now() - new Date(st.start_date || Date.now())) / 864e5);
+  const days = Math.max(0, Math.floor((Date.now() - new Date((st.start_date || "") + "T00:00:00")) / 864e5)) || 0;
   const pace = start * Math.pow(2, Math.min(days, st.goal_days || 182) / (st.goal_days || 182));
   const ahead = s.equity - pace;
   const wr = s.stats && s.stats.win_rate != null ? s.stats.win_rate + "%" : "n/a";
