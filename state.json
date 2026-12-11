@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:02-05:00",
+  "updated": "2026-12-11T15:20-05:00",
   "slot": "close",
   "mode": "paper",
   "settings": {
@@ -8,7 +8,8 @@
     "goal_days": 182,
     "risk_pct": 0.2,
     "cap": 100.0,
-    "max_positions": 2,
+    "max_positions": 7,
+    "total_risk_pct": 0.6,
     "start_date": "2026-12-11"
   },
   "book_equity": 500.0,
@@ -16,115 +17,294 @@
   "equity": 500.0,
   "at_risk": 0,
   "positions": [],
-  "scanned_at": "2026-12-11T15:02-05:00",
+  "sleeves": {
+    "credit": {
+      "label": "Credit spreads",
+      "risk_pct": 0.2,
+      "cap": 100.0,
+      "max_positions": 2,
+      "at_risk": 0,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null
+      },
+      "realized": 0
+    },
+    "debit": {
+      "label": "Debit spreads and butterflies",
+      "risk_pct": 0.1,
+      "cap": 50.0,
+      "max_positions": 1,
+      "at_risk": 0,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null
+      },
+      "realized": 0
+    },
+    "options": {
+      "label": "Calls and puts",
+      "risk_pct": 0.1,
+      "cap": 50.0,
+      "max_positions": 2,
+      "at_risk": 0,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null
+      },
+      "realized": 0
+    },
+    "momentum": {
+      "label": "Momentum stocks",
+      "risk_pct": 0.05,
+      "cap": 25.0,
+      "max_positions": 2,
+      "at_risk": 0,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null
+      },
+      "realized": 0
+    }
+  },
+  "scanned_at": "2026-12-11T15:20-05:00",
   "candidates": [
     {
       "ticker": "NVDA",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 98.0,
+      "iv_rank": 97.9,
       "iv_source": "HV proxy",
-      "em_pct": 18.6,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 18.7,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.53,
+      "avg_volume": 366100299.05,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 98 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 98 too high to buy premium"
+      }
     },
     {
       "ticker": "TSLA",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 84.7,
+      "iv_rank": 84.5,
       "iv_source": "HV proxy",
       "em_pct": 15.1,
-      "note": "Credit under 20% of width"
+      "note": "Credit under 20% of width",
+      "rel_volume": 0.63,
+      "avg_volume": 35094749.35,
+      "notes": {
+        "credit": "Credit under 20% of width",
+        "debit": "IV rank 84 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 84 too high to buy premium"
+      }
     },
     {
       "ticker": "XLK",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 82.9,
+      "iv_rank": 82.5,
       "iv_source": "HV proxy",
-      "em_pct": 10.7,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 10.8,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.63,
+      "avg_volume": 15344435.05,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 82 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 82 too high to buy premium"
+      }
     },
     {
       "ticker": "SPY",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 81.7,
+      "iv_rank": 81.4,
       "iv_source": "HV proxy",
-      "em_pct": 5.9,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 6.2,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.72,
+      "avg_volume": 59041045.0,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 81 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 81 too high to buy premium"
+      }
     },
     {
       "ticker": "QQQ",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 81.3,
+      "iv_rank": 80.9,
       "iv_source": "HV proxy",
       "em_pct": 8.6,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.68,
+      "avg_volume": 54888263.45,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 81 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 81 too high to buy premium"
+      }
     },
     {
       "ticker": "IONQ",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 75.5,
+      "iv_rank": 75.4,
       "iv_source": "HV proxy",
-      "em_pct": 28.1,
-      "note": "No short strike in the 0.20 to 0.30 delta band"
+      "em_pct": 28.5,
+      "note": "No short strike in the 0.20 to 0.30 delta band",
+      "rel_volume": 0.61,
+      "avg_volume": 31029214.75,
+      "notes": {
+        "credit": "No short strike in the 0.20 to 0.30 delta band",
+        "debit": "IV rank 75 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 75 too high to buy premium"
+      }
     },
     {
       "ticker": "DIA",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 74.8,
+      "iv_rank": 74.6,
       "iv_source": "HV proxy",
-      "em_pct": 5.4,
-      "note": "Max loss $412 over the $100 cap"
+      "em_pct": 5.3,
+      "note": "Liquidity: 510 bid/ask too wide (2.75/3.05)",
+      "rel_volume": 0.61,
+      "avg_volume": 3196231.95,
+      "notes": {
+        "credit": "Liquidity: 510 bid/ask too wide (2.75/3.05)",
+        "debit": "IV rank 75 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 75 too high to buy premium"
+      }
     },
     {
       "ticker": "IWM",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 67.6,
+      "iv_rank": 67.5,
       "iv_source": "HV proxy",
-      "em_pct": 6.6,
-      "note": "Short leg open interest too low"
+      "em_pct": 6.7,
+      "note": "Liquidity: 277 open interest 0 under 100",
+      "rel_volume": 0.83,
+      "avg_volume": 25781485.2,
+      "notes": {
+        "credit": "Liquidity: 277 open interest 0 under 100",
+        "debit": "IV rank 68 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 68 too high to buy premium"
+      }
     },
     {
       "ticker": "MSTR",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 66.7,
+      "iv_rank": 66.9,
       "iv_source": "HV proxy",
-      "em_pct": 30.9,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 31.0,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.61,
+      "avg_volume": 34086872.15,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 67 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 67 too high to buy premium"
+      }
     },
     {
       "ticker": "AMD",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 65.7,
+      "iv_rank": 65.2,
       "iv_source": "HV proxy",
-      "em_pct": 22.0,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 22.2,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.42,
+      "avg_volume": 38296500.7,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 65 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 65 too high to buy premium"
+      }
     },
     {
       "ticker": "XLF",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 61.2,
+      "iv_rank": 61.3,
       "iv_source": "HV proxy",
-      "em_pct": 6.3,
-      "note": "Credit under 20% of width"
+      "em_pct": 6.4,
+      "note": "Credit under 20% of width",
+      "rel_volume": 0.68,
+      "avg_volume": 40325155.2,
+      "notes": {
+        "credit": "Credit under 20% of width",
+        "debit": "IV rank 61 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 61 too high to buy premium"
+      }
     },
     {
       "ticker": "CEG",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 58.6,
+      "iv_rank": 58.7,
       "iv_source": "HV proxy",
-      "em_pct": 14.8,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 14.9,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.74,
+      "avg_volume": 3475430.55,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 59 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 59 too high to buy premium"
+      }
+    },
+    {
+      "ticker": "XLE",
+      "status": "watch",
+      "bias": "bearish",
+      "iv_rank": 56.7,
+      "iv_source": "HV proxy",
+      "em_pct": 7.5,
+      "note": "Credit under 20% of width",
+      "rel_volume": 1.6,
+      "avg_volume": 28313206.8,
+      "notes": {
+        "credit": "Credit under 20% of width",
+        "debit": "IV rank 57 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 57 too high to buy premium"
+      }
     },
     {
       "ticker": "COIN",
@@ -132,44 +312,67 @@
       "bias": "bearish",
       "iv_rank": 54.2,
       "iv_source": "HV proxy",
-      "em_pct": 23.5,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
-    },
-    {
-      "ticker": "XLE",
-      "status": "watch",
-      "bias": "bearish",
-      "iv_rank": 53.9,
-      "iv_source": "HV proxy",
-      "em_pct": 7.6,
-      "note": "Credit under 20% of width"
+      "em_pct": 23.7,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.39,
+      "avg_volume": 10761402.3,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "IV rank 54 too high to buy premium",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "IV rank 54 too high to buy premium"
+      }
     },
     {
       "ticker": "SMCI",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 38.2,
+      "iv_rank": 38.4,
       "iv_source": "HV proxy",
-      "em_pct": 25.9,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 26.2,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.6,
+      "avg_volume": 41606534.25,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "Volume 0.6x of normal, needs 1.5x to move",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "Volume 0.6x of normal, needs 1.5x to move"
+      }
     },
     {
       "ticker": "OKLO",
       "status": "watch",
       "bias": "bearish",
-      "iv_rank": 35.8,
+      "iv_rank": 35.7,
       "iv_source": "HV proxy",
-      "em_pct": 28.9,
-      "note": "No short strike beyond both the HTF level and the expected-move buffer"
+      "em_pct": 28.5,
+      "note": "No short strike beyond both the HTF level and the expected-move buffer",
+      "rel_volume": 0.54,
+      "avg_volume": 8106085.2,
+      "notes": {
+        "credit": "No short strike beyond both the HTF level and the expected-move buffer",
+        "debit": "Volume 0.5x of normal, needs 1.5x to move",
+        "butterfly": "Butterflies need a sideways market",
+        "options": "Volume 0.5x of normal, needs 1.5x to move"
+      }
     },
     {
       "ticker": "RIOT",
       "status": "watch",
       "bias": "neutral",
-      "iv_rank": 49.6,
+      "iv_rank": 49.7,
       "iv_source": "HV proxy",
       "em_pct": 28.9,
-      "note": "No clear bias and IV not high enough for a condor"
+      "note": "No clear bias and IV not high enough for a condor",
+      "rel_volume": 0.66,
+      "avg_volume": 20883612.95,
+      "notes": {
+        "credit": "No clear bias and IV not high enough for a condor",
+        "debit": "No clear trend",
+        "butterfly": "Liquidity: 33 has no bid",
+        "options": "No clear trend"
+      }
     },
     {
       "ticker": "PLTR",
@@ -177,8 +380,16 @@
       "bias": "neutral",
       "iv_rank": 48.5,
       "iv_source": "HV proxy",
-      "em_pct": 16.3,
-      "note": "No clear bias and IV not high enough for a condor"
+      "em_pct": 16.6,
+      "note": "No clear bias and IV not high enough for a condor",
+      "rel_volume": 0.59,
+      "avg_volume": 19849874.05,
+      "notes": {
+        "credit": "No clear bias and IV not high enough for a condor",
+        "debit": "No clear trend",
+        "butterfly": "Liquidity: 340 has no bid",
+        "options": "No clear trend"
+      }
     },
     {
       "ticker": "RGTI",
@@ -187,7 +398,10 @@
       "iv_rank": null,
       "iv_source": "-",
       "em_pct": null,
-      "note": "Price under $15"
+      "note": "Price under $15",
+      "rel_volume": 0.45,
+      "avg_volume": 23050725.3,
+      "notes": {}
     },
     {
       "ticker": "MARA",
@@ -196,7 +410,10 @@
       "iv_rank": null,
       "iv_source": "-",
       "em_pct": null,
-      "note": "Price under $15"
+      "note": "Price under $15",
+      "rel_volume": 0.74,
+      "avg_volume": 39005532.7,
+      "notes": {}
     },
     {
       "ticker": "SMR",
@@ -205,7 +422,10 @@
       "iv_rank": null,
       "iv_source": "-",
       "em_pct": null,
-      "note": "Price under $15"
+      "note": "Price under $15",
+      "rel_volume": 0.71,
+      "avg_volume": 30926237.55,
+      "notes": {}
     },
     {
       "ticker": "RIVN",
@@ -214,10 +434,21 @@
       "iv_rank": null,
       "iv_source": "-",
       "em_pct": null,
-      "note": "Price under $15"
+      "note": "Price under $15",
+      "rel_volume": 0.88,
+      "avg_volume": 30624523.0,
+      "notes": {}
     }
   ],
   "tickets": [],
+  "momentum": {
+    "rows": [],
+    "swept": {
+      "symbols": 4928,
+      "quoted": 4922,
+      "spikes": 0
+    }
+  },
   "stats": {
     "trades": 0,
     "win_rate": null,
@@ -235,6 +466,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-11T20:20:30+00:00",
+      "agent": "Telegram",
+      "text": "After-close review sent"
+    },
+    {
+      "at": "2026-12-11T20:20:29+00:00",
+      "agent": "Main agent",
+      "text": "No ticket passed every check today"
+    },
+    {
+      "at": "2026-12-11T20:20:29+00:00",
+      "agent": "Scanner",
+      "text": "Scanned 22 option tickers (0 credit-ready, 4 blocked) and swept 4922 stocks for volume spikes (0 found)"
+    },
     {
       "at": "2026-12-11T20:02:12+00:00",
       "agent": "Telegram",
