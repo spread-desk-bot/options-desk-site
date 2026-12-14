@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T15:37-05:00",
-  "slot": "check",
+  "updated": "2026-12-14T08:49-05:00",
+  "slot": "premarket",
   "mode": "paper",
   "settings": {
     "starting_capital": 500.0,
@@ -2349,9 +2349,20 @@
       "equity": 500.0,
       "realized": 0.0,
       "open_pnl": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 500.0,
+      "realized": 0.0,
+      "open_pnl": 0.0
     }
   ],
   "events": [
+    {
+      "at": "2026-12-14T13:49:57+00:00",
+      "agent": "Telegram",
+      "text": "Pre-market brief sent"
+    },
     {
       "at": "2026-12-11T20:28:30+00:00",
       "agent": "Telegram",
