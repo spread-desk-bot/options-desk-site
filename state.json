@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:50-05:00",
+  "updated": "2026-12-14T15:55-05:00",
   "slot": "check",
   "mode": "paper",
   "settings": {
@@ -37,7 +37,7 @@
       "stop_price": null,
       "target_price": null,
       "pnl": -8.0,
-      "distance_pct": 4.6
+      "distance_pct": 4.5
     }
   ],
   "sleeves": {
