@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T15:40-05:00",
-  "slot": "scan",
+  "updated": "2026-12-14T15:45-05:00",
+  "slot": "check",
   "mode": "paper",
   "settings": {
     "starting_capital": 500.0,
@@ -13,8 +13,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 500.0,
-  "open_pnl": -6.5,
-  "equity": 493.5,
+  "open_pnl": -8.0,
+  "equity": 492.0,
   "at_risk": 82.0,
   "positions": [
     {
@@ -36,8 +36,8 @@
       "target": 9.0,
       "stop_price": null,
       "target_price": null,
-      "pnl": -6.5,
-      "distance_pct": 4.7
+      "pnl": -8.0,
+      "distance_pct": 4.6
     }
   ],
   "sleeves": {
@@ -47,7 +47,7 @@
       "cap": 100.0,
       "max_positions": 2,
       "at_risk": 82.0,
-      "open_pnl": -6.5,
+      "open_pnl": -8.0,
       "stats": {
         "trades": 0,
         "win_rate": null,
@@ -2464,9 +2464,9 @@
     },
     {
       "date": "2026-12-14",
-      "equity": 493.5,
+      "equity": 492.0,
       "realized": 0.0,
-      "open_pnl": -6.5
+      "open_pnl": -8.0
     }
   ],
   "events": [
