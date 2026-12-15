@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T15:40-05:00",
-  "slot": "scan",
+  "updated": "2026-12-15T15:45-05:00",
+  "slot": "check",
   "mode": "paper",
   "data_feed": "live",
   "settings": {
@@ -14,8 +14,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 487.79,
-  "open_pnl": 15.79,
-  "equity": 503.58,
+  "open_pnl": 18.74,
+  "equity": 506.53,
   "at_risk": 99.55,
   "positions": [
     {
@@ -37,8 +37,8 @@
       "target": 9.0,
       "stop_price": null,
       "target_price": null,
-      "pnl": -0.5,
-      "distance_pct": 6.5
+      "pnl": 0.0,
+      "distance_pct": 6.4
     },
     {
       "id": 3,
@@ -59,7 +59,7 @@
       "target": 22.04,
       "stop_price": 1.3,
       "target_price": 1.74,
-      "pnl": 11.78,
+      "pnl": 14.44,
       "distance_pct": null
     },
     {
@@ -81,7 +81,7 @@
       "target": 20.91,
       "stop_price": 2.72,
       "target_price": 3.38,
-      "pnl": 4.51,
+      "pnl": 4.3,
       "distance_pct": null
     }
   ],
@@ -92,7 +92,7 @@
       "cap": 97.56,
       "max_positions": 2,
       "at_risk": 82.0,
-      "open_pnl": -0.5,
+      "open_pnl": 0,
       "stats": {
         "trades": 0,
         "win_rate": null,
@@ -158,7 +158,7 @@
       "cap": 24.39,
       "max_positions": 2,
       "at_risk": 17.55,
-      "open_pnl": 16.29,
+      "open_pnl": 18.74,
       "stats": {
         "trades": 1,
         "win_rate": 0.0,
@@ -2719,9 +2719,9 @@
     },
     {
       "date": "2026-12-15",
-      "equity": 503.58000000000004,
+      "equity": 506.53000000000003,
       "realized": -12.21,
-      "open_pnl": 15.79
+      "open_pnl": 18.74
     }
   ],
   "events": [
