@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T11:50-05:00",
-  "slot": "scan",
+  "updated": "2026-12-15T11:55-05:00",
+  "slot": "lunch",
   "mode": "paper",
   "data_feed": "delayed",
   "settings": {
@@ -14,8 +14,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 487.79,
-  "open_pnl": -3.5,
-  "equity": 484.29,
+  "open_pnl": -3.0,
+  "equity": 484.79,
   "at_risk": 82.0,
   "positions": [
     {
@@ -37,7 +37,7 @@
       "target": 9.0,
       "stop_price": null,
       "target_price": null,
-      "pnl": -3.5,
+      "pnl": -3.0,
       "distance_pct": 5.9
     }
   ],
@@ -48,7 +48,7 @@
       "cap": 97.56,
       "max_positions": 2,
       "at_risk": 82.0,
-      "open_pnl": -3.5,
+      "open_pnl": -3.0,
       "stats": {
         "trades": 0,
         "win_rate": null,
@@ -2511,12 +2511,17 @@
     },
     {
       "date": "2026-12-15",
-      "equity": 484.29,
+      "equity": 484.79,
       "realized": -12.21,
-      "open_pnl": -3.5
+      "open_pnl": -3.0
     }
   ],
   "events": [
+    {
+      "at": "2026-12-15T16:55:20+00:00",
+      "agent": "Risk and journal",
+      "text": "Lunch check: no stops or targets hit"
+    },
     {
       "at": "2026-12-15T16:00:35+00:00",
       "agent": "Risk and journal",
@@ -2636,11 +2641,6 @@
       "at": "2026-12-11T20:27:05+00:00",
       "agent": "Scanner",
       "text": "Scanned 22 option tickers (0 credit-ready, 4 blocked) and swept 4922 stocks for volume spikes (0 found)"
-    },
-    {
-      "at": "2026-12-11T20:20:30+00:00",
-      "agent": "Telegram",
-      "text": "After-close review sent"
     }
   ]
 }
