@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:34-05:00",
+  "updated": "2026-12-15T12:35-05:00",
   "slot": "scan",
   "mode": "paper",
   "data_feed": "live",
@@ -107,7 +107,7 @@
       "realized": -12.21
     }
   },
-  "scanned_at": "2026-12-15T12:34-05:00",
+  "scanned_at": "2026-12-15T12:35-05:00",
   "candidates": [
     {
       "ticker": "SPY",
