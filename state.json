@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:47-05:00",
+  "updated": "2026-12-17T13:49-05:00",
   "slot": "fast",
   "mode": "paper",
   "data_feed": "live",
@@ -15,13 +15,13 @@
     "goal_days": 182,
     "risk_pct": 0.2,
     "cap": 94.17,
-    "max_positions": 2,
+    "max_positions": 3,
     "total_risk_pct": 0.65,
     "start_date": "2026-12-11"
   },
   "book_equity": 470.83,
-  "open_pnl": 54.0,
-  "equity": 524.83,
+  "open_pnl": 53.5,
+  "equity": 524.33,
   "at_risk": 40.0,
   "positions": [
     {
@@ -43,7 +43,7 @@
       "target": 57.0,
       "stop_price": null,
       "target_price": null,
-      "pnl": 54.0,
+      "pnl": 53.5,
       "distance_pct": null,
       "tp_stage": 1,
       "orig_qty": 1,
@@ -80,8 +80,8 @@
         "width": 1.0,
         "orig_qty": 1,
         "banked": 0.0,
-        "underlying": 716.88,
-        "value_now": 0.94,
+        "underlying": 716.78,
+        "value_now": 0.935,
         "why": "SPY 711.47 broke its opening range high 711.03 and is above VWAP. Buy the 712 call, sell the 713, expiring today. +50% / -50% of the debit, out by 3:30 PM.",
         "technicals": "Broke the 30-min range high 711.03, above VWAP 708.04, daily trend mixed",
         "liquidity": "712C OI 6136 vol 105509 1.62/1.63; 713C OI 2945 vol 58357 1.15/1.16",
@@ -158,12 +158,12 @@
   ],
   "sleeves": {
     "credit": {
-      "label": "Credit spreads",
+      "label": "Bear call spreads",
       "risk_pct": 0.2,
       "cap": 94.17,
-      "max_positions": 2,
+      "max_positions": 1,
       "at_risk": 0,
-      "active": false,
+      "active": true,
       "open_pnl": 0,
       "stats": {
         "trades": 0,
@@ -260,7 +260,7 @@
       "max_positions": 1,
       "at_risk": 40.0,
       "active": true,
-      "open_pnl": 54.0,
+      "open_pnl": 53.5,
       "stats": {
         "trades": 3,
         "win_rate": 66.7,
@@ -2639,7 +2639,13 @@
     "notes": {},
     "detail": {}
   },
+  "bear": {
+    "date": "2026-12-17",
+    "notes": {},
+    "detail": {}
+  },
   "active_sleeves": [
+    "credit",
     "swing",
     "zerodte"
   ],
@@ -3797,6 +3803,14 @@
       [
         "13:47",
         524.83
+      ],
+      [
+        "13:48",
+        523.33
+      ],
+      [
+        "13:49",
+        524.33
       ]
     ]
   },
@@ -4699,6 +4713,14 @@
         [
           "13:47",
           54.0
+        ],
+        [
+          "13:48",
+          52.5
+        ],
+        [
+          "13:49",
+          53.5
         ]
       ]
     }
