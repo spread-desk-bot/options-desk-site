@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T15:40-05:00",
-  "slot": "fast",
+  "updated": "2026-12-18T15:55-05:00",
+  "slot": "check",
   "mode": "paper",
   "data_feed": "live",
   "telegram": {
@@ -20,8 +20,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 525.83,
-  "open_pnl": -3.0,
-  "equity": 522.83,
+  "open_pnl": -1.0,
+  "equity": 524.83,
   "at_risk": 212.0,
   "positions": [
     {
@@ -43,8 +43,8 @@
       "target": 11.5,
       "stop_price": null,
       "target_price": null,
-      "pnl": -3.0,
-      "distance_pct": 3.0,
+      "pnl": -1.0,
+      "distance_pct": 3.2,
       "tp_stage": 0,
       "orig_qty": 1,
       "banked": 0,
@@ -80,8 +80,8 @@
         "width": 1.0,
         "orig_qty": 1,
         "banked": 0.0,
-        "underlying": 267.105,
-        "value_now": 0.26,
+        "underlying": 266.48,
+        "value_now": 0.24,
         "why": "IWM 264.62: 2-day RSI 100 (overbought) below the 200-day average 280.03. Sell the 275 call, buy the 276, 2027-01-15 (29 days) for $0.23. Take profit at 50% of the credit, stop at a loss equal to the credit, out by 2027-01-07 or 7 days to expiration.",
         "technicals": "2-day RSI 100 (overbought) below the 200-day average 280.03",
         "liquidity": "275C OI 26553 vol 2531 1.70/1.73; 276C OI 732 vol 197 1.47/1.50",
@@ -352,7 +352,7 @@
       "max_positions": 1,
       "at_risk": 77.0,
       "active": true,
-      "open_pnl": -3.0,
+      "open_pnl": -1.0,
       "stats": {
         "trades": 0,
         "win_rate": null,
@@ -4486,8 +4486,48 @@
         522.83
       ],
       [
-        "15:40",
+        "15:45",
         522.83
+      ],
+      [
+        "15:46",
+        523.33
+      ],
+      [
+        "15:47",
+        523.83
+      ],
+      [
+        "15:48",
+        524.33
+      ],
+      [
+        "15:49",
+        524.33
+      ],
+      [
+        "15:50",
+        524.83
+      ],
+      [
+        "15:51",
+        524.33
+      ],
+      [
+        "15:52",
+        524.83
+      ],
+      [
+        "15:53",
+        523.83
+      ],
+      [
+        "15:54",
+        524.83
+      ],
+      [
+        "15:55",
+        524.83
       ]
     ]
   },
@@ -6048,8 +6088,48 @@
           -3.0
         ],
         [
-          "15:40",
+          "15:45",
           -3.0
+        ],
+        [
+          "15:46",
+          -2.5
+        ],
+        [
+          "15:47",
+          -2.0
+        ],
+        [
+          "15:48",
+          -1.5
+        ],
+        [
+          "15:49",
+          -1.5
+        ],
+        [
+          "15:50",
+          -1.0
+        ],
+        [
+          "15:51",
+          -1.5
+        ],
+        [
+          "15:52",
+          -1.0
+        ],
+        [
+          "15:53",
+          -2.0
+        ],
+        [
+          "15:54",
+          -1.0
+        ],
+        [
+          "15:55",
+          -1.0
         ]
       ]
     }
