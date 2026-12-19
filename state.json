@@ -1,0 +1,7438 @@
+{
+  "updated": "2026-12-18T19:45-05:00",
+  "slot": "check",
+  "mode": "paper",
+  "data_feed": "live",
+  "telegram": {
+    "status": "sent",
+    "message_id": 52,
+    "chat_type": "private",
+    "at": "2026-12-18T16:15:28-05:00"
+  },
+  "settings": {
+    "starting_capital": 500.0,
+    "goal": 1000,
+    "goal_days": 182,
+    "risk_pct": 0.2,
+    "cap": 105.17,
+    "max_positions": 3,
+    "total_risk_pct": 0.65,
+    "start_date": "2026-12-11"
+  },
+  "book_equity": 525.83,
+  "open_pnl": -0.5,
+  "equity": 525.33,
+  "at_risk": 77.0,
+  "positions": [
+    {
+      "id": 10,
+      "ticker": "IWM",
+      "label": "IWM 275/276 bear call",
+      "structure": "bear_call",
+      "status": "open",
+      "sleeve": "credit",
+      "kind": "credit",
+      "mode": "paper",
+      "expiration": "2027-01-15",
+      "dte": 27,
+      "credit": 0.23,
+      "qty": 1,
+      "shares": null,
+      "max_loss": 77.0,
+      "stop": -23.0,
+      "target": 11.5,
+      "stop_price": null,
+      "target_price": null,
+      "pnl": -0.5,
+      "distance_pct": 3.1,
+      "tp_stage": 0,
+      "orig_qty": 1,
+      "banked": 0,
+      "next_tp": 5.75,
+      "next_tp_pct": 25,
+      "detail": {
+        "opened_at": "2026-12-17T20:36:19+00:00",
+        "closed_at": null,
+        "planned": 0.23,
+        "fill": 0.23,
+        "fill_model": "live",
+        "slippage": 0.0,
+        "close_price": null,
+        "legs": [
+          {
+            "occ": "IWM270115C00275000",
+            "type": "call",
+            "strike": 275.0,
+            "side": "short"
+          },
+          {
+            "occ": "IWM270115C00276000",
+            "type": "call",
+            "strike": 276.0,
+            "side": "long"
+          }
+        ],
+        "max_profit": 23.0,
+        "stop_at": -23.0,
+        "target_at": 11.5,
+        "exit_dte": 21,
+        "hold_until": "2027-01-07",
+        "width": 1.0,
+        "orig_qty": 1,
+        "banked": 0.0,
+        "underlying": 266.81,
+        "value_now": 0.235,
+        "why": "IWM 264.62: 2-day RSI 100 (overbought) below the 200-day average 280.03. Sell the 275 call, buy the 276, 2027-01-15 (29 days) for $0.23. Take profit at 50% of the credit, stop at a loss equal to the credit, out by 2027-01-07 or 7 days to expiration.",
+        "technicals": "2-day RSI 100 (overbought) below the 200-day average 280.03",
+        "liquidity": "275C OI 26553 vol 2531 1.70/1.73; 276C OI 732 vol 197 1.47/1.50",
+        "pop": 0.76,
+        "signal": [
+          {
+            "check": "Below the 200-day average (downtrend)",
+            "ok": true,
+            "saw": "264.62 vs 280.03"
+          },
+          {
+            "check": "Overbought: 2-day RSI over 90",
+            "ok": true,
+            "saw": "2-day RSI 100"
+          },
+          {
+            "check": "Short call near 25 delta",
+            "ok": true,
+            "saw": "275 call, delta 0.24"
+          },
+          {
+            "check": "About 30 days out",
+            "ok": true,
+            "saw": "2027-01-15 (29 days)"
+          },
+          {
+            "check": "Credit at least $0.15",
+            "ok": true,
+            "saw": "$0.23 mid, $0.20 at the bid"
+          },
+          {
+            "check": "Risk fits the budget",
+            "ok": true,
+            "saw": "1 x $77 (cap $105)"
+          },
+          {
+            "check": "Both legs liquid",
+            "ok": true,
+            "saw": "275C OI 26553 vol 2531 1.70/1.73; 276C OI 732 vol 197 1.47/1.50"
+          }
+        ],
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 1 bear call spreads slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$77 vs $105 cap (20%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "ETF, no earnings"
+          },
+          {
+            "check": "5. Beyond HTF level and expected-move buffer",
+            "passed": true,
+            "detail": "IWM 264.62: 2-day RSI 100 (overbought) below the 200-day average 280.03. Sell the 275 call, buy the 276, 2027-01-15 (29 days) for $0.23. Take profit at 50% of the credit, stop at a loss equal to the credit, out by 2027-01-07 or 7 days to expiration."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "None pts. 2-day RSI 100 (overbought) below the 200-day average 280.03"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "275C OI 26553 vol 2531 1.70/1.73; 276C OI 732 vol 197 1.47/1.50"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$77 at risk after this trade vs $342 limit (65%)"
+          }
+        ],
+        "ticket_at": "2026-12-17T20:36:18+00:00",
+        "ta_score": null,
+        "events": [
+          {
+            "at": "2026-12-17T20:39:22+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill (live prices): IWM 275/276 bear call at $0.23 at the limit"
+          },
+          {
+            "at": "2026-12-17T20:36:19+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: IWM bear call (bear call spreads)"
+          },
+          {
+            "at": "2026-12-17T20:36:19+00:00",
+            "agent": "Main agent",
+            "text": "Paper order placed: IWM 275/276 bear call at $0.23 credit"
+          }
+        ]
+      }
+    }
+  ],
+  "sleeves": {
+    "credit": {
+      "label": "Bear call spreads",
+      "risk_pct": 0.2,
+      "cap": 105.17,
+      "max_positions": 1,
+      "at_risk": 77.0,
+      "active": true,
+      "open_pnl": -0.5,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null,
+        "breakeven_win_rate": null,
+        "profit_factor": null,
+        "total": 0,
+        "slippage_avg": 0.0,
+        "slippage_total": 0.0,
+        "fills": 1,
+        "excluded": 1
+      },
+      "realized": -16.0
+    },
+    "debit": {
+      "label": "Debit spreads and butterflies",
+      "risk_pct": 0.15,
+      "cap": 78.87,
+      "max_positions": 2,
+      "at_risk": 0,
+      "active": false,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null,
+        "breakeven_win_rate": null,
+        "profit_factor": null,
+        "total": 0,
+        "slippage_avg": null,
+        "slippage_total": null,
+        "fills": 0,
+        "excluded": 0
+      },
+      "realized": 0
+    },
+    "options": {
+      "label": "Calls and puts",
+      "risk_pct": 0.1,
+      "cap": 52.58,
+      "max_positions": 2,
+      "at_risk": 0,
+      "active": false,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null,
+        "breakeven_win_rate": null,
+        "profit_factor": null,
+        "total": 0,
+        "slippage_avg": null,
+        "slippage_total": null,
+        "fills": 0,
+        "excluded": 0
+      },
+      "realized": 0
+    },
+    "momentum": {
+      "label": "Momentum stocks",
+      "risk_pct": 0.05,
+      "cap": 26.29,
+      "max_positions": 2,
+      "at_risk": 0,
+      "active": false,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 3,
+        "win_rate": 33.3,
+        "avg_win": 12.6,
+        "avg_loss": -7.28,
+        "expectancy": -0.65,
+        "breakeven_win_rate": 36.6,
+        "profit_factor": 0.87,
+        "total": -1.96,
+        "slippage_avg": -0.16,
+        "slippage_total": -0.48,
+        "fills": 3,
+        "excluded": 1
+      },
+      "realized": -14.17
+    },
+    "zerodte": {
+      "label": "SPY/QQQ ORB",
+      "risk_pct": 0.32,
+      "cap": 168.27,
+      "max_positions": 1,
+      "at_risk": 0,
+      "active": true,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 4,
+        "win_rate": 75.0,
+        "avg_win": 25.67,
+        "avg_loss": -21.0,
+        "expectancy": 14.0,
+        "breakeven_win_rate": 45.0,
+        "profit_factor": 3.67,
+        "total": 56.0,
+        "slippage_avg": -1.75,
+        "slippage_total": -7.0,
+        "fills": 4,
+        "excluded": 0
+      },
+      "realized": 56.0
+    },
+    "swing": {
+      "label": "Swing call spreads",
+      "risk_pct": 0.32,
+      "cap": 168.27,
+      "max_positions": 1,
+      "at_risk": 0,
+      "active": true,
+      "open_pnl": 0,
+      "stats": {
+        "trades": 0,
+        "win_rate": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "expectancy": null,
+        "breakeven_win_rate": null,
+        "profit_factor": null,
+        "total": 0,
+        "slippage_avg": null,
+        "slippage_total": null,
+        "fills": 0,
+        "excluded": 0
+      },
+      "realized": 0
+    }
+  },
+  "scanned_at": "2026-12-18T16:15-05:00",
+  "candidates": [
+    {
+      "ticker": "TSLA",
+      "status": "ready",
+      "bias": "neutral",
+      "iv_rank": 91.0,
+      "iv_source": "HV proxy",
+      "em_pct": 12.1,
+      "note": "Passed scanner filters",
+      "rel_volume": 1.5,
+      "avg_volume": 36076483.7,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "neutral",
+        "bull": 5,
+        "bear": 0,
+        "range": 4,
+        "range_max": 5,
+        "rsi": 55.3,
+        "adx": 13.7,
+        "rs_vs_spy": 3.4,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 393.33, 20d 381.74, 50d 381.61",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "above 379.07",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "RSI",
+            "saw": "55",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "-0.286 (rising)",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+3.4% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.5x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "14",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "55",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 51% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.6 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "MSTR",
+      "status": "ready",
+      "bias": "bearish",
+      "iv_rank": 74.0,
+      "iv_source": "HV proxy",
+      "em_pct": 29.2,
+      "note": "Passed scanner filters",
+      "rel_volume": 1.02,
+      "avg_volume": 36947375.2,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "bearish",
+        "bull": 1,
+        "bear": 5,
+        "range": 0,
+        "range_max": 5,
+        "rsi": 31.3,
+        "adx": 48.0,
+        "rs_vs_spy": -32.9,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 59.15, 20d 69.85, 50d 106.97",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 125.82",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "31",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.856 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-32.9% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.0x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "48",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "31",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 66% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "1.6 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "XLE",
+      "status": "ready",
+      "bias": "bearish",
+      "iv_rank": 67.1,
+      "iv_source": "HV proxy",
+      "em_pct": 6.9,
+      "note": "Passed scanner filters",
+      "rel_volume": 1.56,
+      "avg_volume": 30848908.15,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "bearish",
+        "bull": 1,
+        "bear": 5,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 44.5,
+        "adx": 25.3,
+        "rs_vs_spy": -3.0,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 60.05, 20d 60.89, 50d 63.82",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 60.29",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "44",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "-0.218 (rising)",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-3.0% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.6x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "25",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "44",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 54% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.6 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "COIN",
+      "status": "ready",
+      "bias": "bearish",
+      "iv_rank": 58.7,
+      "iv_source": "HV proxy",
+      "em_pct": 23.1,
+      "note": "Passed scanner filters",
+      "rel_volume": 1.03,
+      "avg_volume": 10715402.6,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "bearish",
+        "bull": 1,
+        "bear": 5,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 38.4,
+        "adx": 44.1,
+        "rs_vs_spy": -15.6,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 93.67, 20d 99.75, 50d 130.54",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 165.58",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "38",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+1.118 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-15.6% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.0x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "44",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "38",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 35% of its range",
+            "ok": true
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.8 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "RIOT",
+      "status": "ready",
+      "bias": "neutral",
+      "iv_rank": 53.2,
+      "iv_source": "HV proxy",
+      "em_pct": 24.0,
+      "note": "Passed scanner filters",
+      "rel_volume": 0.73,
+      "avg_volume": 19150672.25,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "neutral",
+        "bull": 4,
+        "bear": 1,
+        "range": 5,
+        "range_max": 5,
+        "rsi": 54.5,
+        "adx": 10.1,
+        "rs_vs_spy": 2.1,
+        "candle": "bullish engulfing",
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 18.39, 20d 17.77, 50d 16.33",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 19.63",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "54",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "-0.121 (rising)",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+2.1% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 0.7x volume",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Candle",
+            "saw": "bullish engulfing",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "10",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "54",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 27% of its range",
+            "ok": true
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.4 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 99.9,
+      "iv_source": "HV proxy",
+      "em_pct": 15.6,
+      "note": "Mixed technicals (bull 1, bear 4, range 2/5)",
+      "rel_volume": 1.04,
+      "avg_volume": 330676011.0,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 1,
+        "bear": 4,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 46.1,
+        "adx": 41.3,
+        "rs_vs_spy": -4.9,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 141.22, 20d 139.39, 50d 174.14",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 198.93",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "46",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+2.202 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-4.9% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.0x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "41",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "46",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 59% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.2 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "XLK",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 90.4,
+      "iv_source": "HV proxy",
+      "em_pct": 8.3,
+      "note": "Mixed technicals (bull 3, bear 1, range 2/5)",
+      "rel_volume": 0.74,
+      "avg_volume": 15439154.2,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 1,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 55.0,
+        "adx": 23.9,
+        "rs_vs_spy": 3.1,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 168.27, 20d 159.36, 50d 171.35",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 173.15",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "55",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+1.550 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+3.1% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 0.7x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "24",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "55",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 40% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "1.6 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "SPY",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 89.7,
+      "iv_source": "HV proxy",
+      "em_pct": 4.4,
+      "note": "Mixed technicals (bull 3, bear 2, range 2/5)",
+      "rel_volume": 1.47,
+      "avg_volume": 62098858.2,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 2,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 51.5,
+        "adx": 31.5,
+        "rs_vs_spy": null,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 727.39, 20d 718.09, 50d 742.00",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 735.86",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "52",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.959 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.5x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "32",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "52",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 75% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.7 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 86.9,
+      "iv_source": "HV proxy",
+      "em_pct": 6.2,
+      "note": "Mixed technicals (bull 3, bear 1, range 2/5)",
+      "rel_volume": 1.1,
+      "avg_volume": 56035701.45,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 1,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 56.2,
+        "adx": 22.1,
+        "rs_vs_spy": 3.5,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 677.90, 20d 648.34, 50d 678.13",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 687.14",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "56",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+4.264 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+3.5% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.1x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "22",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "56",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 57% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "1.7 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "CEG",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 79.6,
+      "iv_source": "HV proxy",
+      "em_pct": 13.0,
+      "note": "Mixed technicals (bull 4, bear 1, range 1/5)",
+      "rel_volume": 2.3,
+      "avg_volume": 4091406.95,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 4,
+        "bear": 1,
+        "range": 1,
+        "range_max": 5,
+        "rsi": 60.2,
+        "adx": 14.2,
+        "rs_vs_spy": 7.0,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 273.67, 20d 246.48, 50d 258.78",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "above 273.16",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "RSI",
+            "saw": "60",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+3.633 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+7.0% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 2.3x volume",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Extension",
+            "saw": "2.3 ATR above the 20-day",
+            "bull": -1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "14",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "60",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 70% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "2.3 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "DIA",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 75.9,
+      "iv_source": "HV proxy",
+      "em_pct": 4.2,
+      "note": "Mixed technicals (bull 1, bear 4, range 2/5)",
+      "rel_volume": 1.35,
+      "avg_volume": 3216771.95,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 1,
+        "bear": 4,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 46.1,
+        "adx": 26.3,
+        "rs_vs_spy": -0.7,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 495.34, 20d 498.16, 50d 510.54",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 508.12",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "46",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "-0.908 (rising)",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-0.7% over 20 days",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.4x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "26",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "46",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 84% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.4 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "IONQ",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 70.6,
+      "iv_source": "HV proxy",
+      "em_pct": 25.7,
+      "note": "Mixed technicals (bull 3, bear 1, range 2/5)",
+      "rel_volume": 1.32,
+      "avg_volume": 31131329.3,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 1,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 64.2,
+        "adx": 19.5,
+        "rs_vs_spy": 60.1,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 36.72, 20d 28.74, 50d 30.12",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 40.38",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "64",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.828 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+60.1% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.3x volume",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Extension",
+            "saw": "2.7 ATR above the 20-day",
+            "bull": -1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "20",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "64",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 80% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "2.7 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "IWM",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 70.2,
+      "iv_source": "HV proxy",
+      "em_pct": 5.0,
+      "note": "Mixed technicals (bull 1, bear 4, range 2/5)",
+      "rel_volume": 1.34,
+      "avg_volume": 27105837.2,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 1,
+        "bear": 4,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 47.2,
+        "adx": 26.6,
+        "rs_vs_spy": -0.6,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 266.81, 20d 268.01, 50d 273.09",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 280.13",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "47",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "-0.438 (rising)",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-0.6% over 20 days",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.3x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "27",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "47",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 85% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.2 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AMD",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 69.4,
+      "iv_source": "HV proxy",
+      "em_pct": 17.9,
+      "note": "Mixed technicals (bull 4, bear 0, range 3/5)",
+      "rel_volume": 1.0,
+      "avg_volume": 34301003.15,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 4,
+        "bear": 0,
+        "range": 3,
+        "range_max": 5,
+        "rsi": 57.6,
+        "adx": 17.5,
+        "rs_vs_spy": 3.2,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 512.84, 20d 441.22, 50d 494.03",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "above 452.35",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "RSI",
+            "saw": "58",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+11.211 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+3.2% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.0x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "18",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "58",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 49% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "2.0 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "XLF",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 69.0,
+      "iv_source": "HV proxy",
+      "em_pct": 5.1,
+      "note": "Mixed technicals (bull 1, bear 4, range 3/5)",
+      "rel_volume": 1.1,
+      "avg_volume": 44631069.8,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 1,
+        "bear": 4,
+        "range": 3,
+        "range_max": 5,
+        "rsi": 45.9,
+        "adx": 19.3,
+        "rs_vs_spy": -2.8,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 54.91, 20d 55.53, 50d 56.18",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "above 54.34",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "RSI",
+            "saw": "46",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "-0.204 (rising)",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-2.8% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.1x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "19",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "46",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 87% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.7 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "OKLO",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 49.7,
+      "iv_source": "HV proxy",
+      "em_pct": 25.3,
+      "note": "Mixed technicals (bull 4, bear 1, range 2/5)",
+      "rel_volume": 2.04,
+      "avg_volume": 8455952.15,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 4,
+        "bear": 1,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 52.5,
+        "adx": 25.3,
+        "rs_vs_spy": 3.4,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 21.89, 20d 20.06, 50d 23.62",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 44.95",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "52",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.414 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+3.4% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 2.0x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "25",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "52",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 40% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "1.0 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 48.6,
+      "iv_source": "HV proxy",
+      "em_pct": 13.4,
+      "note": "Mixed technicals (bull 4, bear 0, range 3/5)",
+      "rel_volume": 2.03,
+      "avg_volume": 20271001.25,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 4,
+        "bear": 0,
+        "range": 3,
+        "range_max": 5,
+        "rsi": 67.6,
+        "adx": 16.5,
+        "rs_vs_spy": 31.3,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 204.26, 20d 176.96, 50d 180.56",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "above 157.86",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "RSI",
+            "saw": "68",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+2.777 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+31.3% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 2.0x volume",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Extension",
+            "saw": "3.0 ATR above the 20-day",
+            "bull": -1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "16",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "68",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 35% of its range",
+            "ok": true
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "3.0 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "SMCI",
+      "status": "watch",
+      "bias": "mixed",
+      "iv_rank": 46.1,
+      "iv_source": "HV proxy",
+      "em_pct": 20.7,
+      "note": "Mixed technicals (bull 3, bear 1, range 3/5)",
+      "rel_volume": 1.17,
+      "avg_volume": 35525894.75,
+      "notes": {
+        "credit": "Only the QQQ/IWM bear call setup trades credit spreads now",
+        "debit": "Paused (no edge in the backtest)",
+        "butterfly": "Paused (no edge in the backtest)",
+        "options": "Paused (no edge in the backtest)"
+      },
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 1,
+        "range": 3,
+        "range_max": 5,
+        "rsi": 53.2,
+        "adx": 24.4,
+        "rs_vs_spy": 7.7,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 26.06, 20d 23.57, 50d 28.36",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 31.59",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "53",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.598 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+7.7% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.2x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "24",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "53",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 20% of its range",
+            "ok": true
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "1.3 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "RGTI",
+      "status": "blocked",
+      "bias": "mixed",
+      "iv_rank": null,
+      "iv_source": "-",
+      "em_pct": null,
+      "note": "Price under $15",
+      "rel_volume": 1.55,
+      "avg_volume": 23170387.9,
+      "notes": {},
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 1,
+        "range": 1,
+        "range_max": 5,
+        "rsi": 64.2,
+        "adx": 20.9,
+        "rs_vs_spy": 62.3,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 13.21, 20d 10.04, 50d 10.79",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 15.71",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "64",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.329 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+62.3% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.6x volume",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Extension",
+            "saw": "2.9 ATR above the 20-day",
+            "bull": -1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "21",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "64",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 85% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "2.9 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "MARA",
+      "status": "blocked",
+      "bias": "bearish",
+      "iv_rank": null,
+      "iv_source": "-",
+      "em_pct": null,
+      "note": "Price under $15",
+      "rel_volume": 0.95,
+      "avg_volume": 38320345.5,
+      "notes": {},
+      "ta": {
+        "bias": "bearish",
+        "bull": 1,
+        "bear": 5,
+        "range": 2,
+        "range_max": 5,
+        "rsi": 43.9,
+        "adx": 27.7,
+        "rs_vs_spy": -20.9,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 5.04, 20d 5.19, 50d 6.45",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 10.27",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "44",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.044 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-20.9% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 0.9x volume",
+            "bull": 0,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "28",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "44",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 50% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.3 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "SMR",
+      "status": "blocked",
+      "bias": "mixed",
+      "iv_rank": null,
+      "iv_source": "-",
+      "em_pct": null,
+      "note": "Price under $15",
+      "rel_volume": 2.12,
+      "avg_volume": 30536961.45,
+      "notes": {},
+      "ta": {
+        "bias": "mixed",
+        "bull": 3,
+        "bear": 5,
+        "range": 1,
+        "range_max": 5,
+        "rsi": 39.1,
+        "adx": 38.6,
+        "rs_vs_spy": -20.2,
+        "candle": "bullish engulfing",
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 3.10, 20d 3.24, 50d 4.51",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 8.77",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "39",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.049 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "lower highs and lower lows",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "-20.2% over 20 days",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 2.1x volume",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Candle",
+            "saw": "bullish engulfing",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "39",
+            "ok": false
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "39",
+            "ok": false
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 63% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "0.4 ATR away",
+            "ok": true
+          },
+          {
+            "check": "No trending structure",
+            "saw": "trending",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "RIVN",
+      "status": "blocked",
+      "bias": "mixed",
+      "iv_rank": null,
+      "iv_source": "-",
+      "em_pct": null,
+      "note": "Price under $15",
+      "rel_volume": 1.36,
+      "avg_volume": 32355405.4,
+      "notes": {},
+      "ta": {
+        "bias": "mixed",
+        "bull": 4,
+        "bear": 1,
+        "range": 3,
+        "range_max": 5,
+        "rsi": 55.6,
+        "adx": 15.0,
+        "rs_vs_spy": 9.7,
+        "candle": null,
+        "sweep": null,
+        "factors": [
+          {
+            "factor": "Trend (20/50-day)",
+            "saw": "price 12.57, 20d 11.77, 50d 12.30",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Long-term (200-day)",
+            "saw": "below 14.93",
+            "bull": 0,
+            "bear": 1
+          },
+          {
+            "factor": "RSI",
+            "saw": "56",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "MACD histogram",
+            "saw": "+0.104 (rising)",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Market structure",
+            "saw": "mixed swings",
+            "bull": 0,
+            "bear": 0
+          },
+          {
+            "factor": "Relative strength vs SPY",
+            "saw": "+9.7% over 20 days",
+            "bull": 1,
+            "bear": 0
+          },
+          {
+            "factor": "Volume confirmation",
+            "saw": "up day on 1.4x volume",
+            "bull": 1,
+            "bear": 0
+          }
+        ],
+        "range_checks": [
+          {
+            "check": "ADX under 20 (no strong trend)",
+            "saw": "15",
+            "ok": true
+          },
+          {
+            "check": "RSI 40 to 60",
+            "saw": "56",
+            "ok": true
+          },
+          {
+            "check": "Bollinger Bands tight",
+            "saw": "width at 40% of its range",
+            "ok": false
+          },
+          {
+            "check": "Price near the 20-day",
+            "saw": "1.2 ATR away",
+            "ok": false
+          },
+          {
+            "check": "No trending structure",
+            "saw": "mixed swings",
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "tickets": [],
+  "momentum": {
+    "rows": [
+      {
+        "ticker": "SKIL",
+        "last": 4.89,
+        "volume": 2812950.0,
+        "rel_volume": 48.5,
+        "dollar_volume": 13755326,
+        "change_pct": 33.98,
+        "low": 3.65,
+        "high": 4.89,
+        "spread_pct": 0.61,
+        "status": "watch",
+        "note": "Volume spike; trades only on a range breakout"
+      },
+      {
+        "ticker": "HOLO",
+        "last": 1.09,
+        "volume": 6986086.0,
+        "rel_volume": 24.2,
+        "dollar_volume": 7614834,
+        "change_pct": 25.29,
+        "low": 0.97,
+        "high": 1.16,
+        "spread_pct": 0.92,
+        "status": "watch",
+        "note": "Volume spike; trades only on a range breakout"
+      }
+    ],
+    "swept": {
+      "symbols": 4928,
+      "quoted": 4922,
+      "spikes": 2
+    },
+    "watchlist": [],
+    "watch_date": "2026-12-18"
+  },
+  "zerodte": {
+    "notes": {
+      "SPY": "Already traded today",
+      "QQQ": "Window closed. Last check 11:30 AM: Ticket built"
+    },
+    "detail": {
+      "QQQ": {
+        "price": 674.2699,
+        "or_high": 669.15,
+        "or_low": 663.33,
+        "vwap": 668.2229,
+        "daily_close": 667.39,
+        "daily_avg": 646.697,
+        "m15_close": 673.77,
+        "m15_ema": 666.9952874237066,
+        "at": "11:30 AM"
+      }
+    },
+    "date": "2026-12-18"
+  },
+  "swing": {
+    "date": "2026-12-18",
+    "notes": {
+      "SPY": "Below its 200-day average (735.85), no bullish swing",
+      "QQQ": "Below its 200-day average (687.13), no bullish swing"
+    },
+    "detail": {
+      "SPY": {
+        "price": 726.92,
+        "sma50": 741.99,
+        "sma200": 735.85,
+        "rsi2": 100.0,
+        "high20": 739.18,
+        "at": "3:37 PM"
+      },
+      "QQQ": {
+        "price": 676.54,
+        "sma50": 678.11,
+        "sma200": 687.13,
+        "rsi2": 100.0,
+        "high20": 676.54,
+        "at": "3:37 PM"
+      }
+    }
+  },
+  "bear": {
+    "date": "2026-12-18",
+    "notes": {
+      "QQQ": "No $1-wide call spread above the price",
+      "IWM": "Ticket built"
+    },
+    "detail": {
+      "QQQ": {
+        "price": 676.53,
+        "sma50": 678.11,
+        "sma200": 687.13,
+        "rsi2": 100.0,
+        "high20": 676.53,
+        "at": "3:37 PM"
+      },
+      "IWM": {
+        "price": 267.2,
+        "sma50": 273.1,
+        "sma200": 280.09,
+        "rsi2": 100.0,
+        "high20": 276.97,
+        "at": "3:37 PM"
+      }
+    }
+  },
+  "active_sleeves": [
+    "credit",
+    "swing",
+    "zerodte"
+  ],
+  "equity_intraday": {
+    "date": "2026-12-18",
+    "points": [
+      [
+        "07:00",
+        524.83
+      ],
+      [
+        "07:15",
+        524.83
+      ],
+      [
+        "07:30",
+        522.83
+      ],
+      [
+        "07:45",
+        525.33
+      ],
+      [
+        "08:00",
+        525.33
+      ],
+      [
+        "08:15",
+        525.83
+      ],
+      [
+        "08:30",
+        526.33
+      ],
+      [
+        "08:45",
+        523.83
+      ],
+      [
+        "09:00",
+        524.83
+      ],
+      [
+        "09:01",
+        527.33
+      ],
+      [
+        "09:02",
+        525.33
+      ],
+      [
+        "09:03",
+        525.33
+      ],
+      [
+        "09:04",
+        525.33
+      ],
+      [
+        "09:05",
+        525.33
+      ],
+      [
+        "09:06",
+        525.33
+      ],
+      [
+        "09:07",
+        525.33
+      ],
+      [
+        "09:08",
+        524.83
+      ],
+      [
+        "09:09",
+        524.33
+      ],
+      [
+        "09:10",
+        524.83
+      ],
+      [
+        "09:11",
+        524.83
+      ],
+      [
+        "09:12",
+        524.83
+      ],
+      [
+        "09:13",
+        525.33
+      ],
+      [
+        "09:14",
+        525.33
+      ],
+      [
+        "09:15",
+        525.83
+      ],
+      [
+        "09:16",
+        524.83
+      ],
+      [
+        "09:17",
+        524.83
+      ],
+      [
+        "09:18",
+        524.33
+      ],
+      [
+        "09:19",
+        524.33
+      ],
+      [
+        "09:20",
+        524.33
+      ],
+      [
+        "09:21",
+        524.33
+      ],
+      [
+        "09:22",
+        524.33
+      ],
+      [
+        "09:23",
+        523.83
+      ],
+      [
+        "09:30",
+        526.83
+      ],
+      [
+        "09:31",
+        526.33
+      ],
+      [
+        "09:32",
+        526.33
+      ],
+      [
+        "09:33",
+        525.83
+      ],
+      [
+        "09:34",
+        526.33
+      ],
+      [
+        "09:35",
+        525.33
+      ],
+      [
+        "09:36",
+        523.83
+      ],
+      [
+        "09:37",
+        523.83
+      ],
+      [
+        "09:38",
+        523.33
+      ],
+      [
+        "09:39",
+        524.33
+      ],
+      [
+        "09:40",
+        522.83
+      ],
+      [
+        "09:41",
+        523.33
+      ],
+      [
+        "09:42",
+        522.83
+      ],
+      [
+        "09:43",
+        523.33
+      ],
+      [
+        "09:44",
+        523.33
+      ],
+      [
+        "09:45",
+        523.33
+      ],
+      [
+        "09:46",
+        523.33
+      ],
+      [
+        "09:47",
+        521.83
+      ],
+      [
+        "09:48",
+        522.33
+      ],
+      [
+        "09:49",
+        521.83
+      ],
+      [
+        "09:50",
+        522.83
+      ],
+      [
+        "09:51",
+        522.33
+      ],
+      [
+        "09:52",
+        522.33
+      ],
+      [
+        "09:53",
+        521.83
+      ],
+      [
+        "09:54",
+        521.83
+      ],
+      [
+        "09:55",
+        523.83
+      ],
+      [
+        "09:56",
+        522.33
+      ],
+      [
+        "09:57",
+        523.33
+      ],
+      [
+        "09:58",
+        522.83
+      ],
+      [
+        "09:59",
+        523.33
+      ],
+      [
+        "10:01",
+        523.83
+      ],
+      [
+        "10:02",
+        523.33
+      ],
+      [
+        "10:03",
+        524.33
+      ],
+      [
+        "10:04",
+        523.83
+      ],
+      [
+        "10:05",
+        524.33
+      ],
+      [
+        "10:06",
+        523.83
+      ],
+      [
+        "10:07",
+        523.83
+      ],
+      [
+        "10:08",
+        522.33
+      ],
+      [
+        "10:09",
+        522.83
+      ],
+      [
+        "10:10",
+        521.83
+      ],
+      [
+        "10:11",
+        522.33
+      ],
+      [
+        "10:12",
+        521.83
+      ],
+      [
+        "10:13",
+        522.83
+      ],
+      [
+        "10:14",
+        521.83
+      ],
+      [
+        "10:15",
+        522.83
+      ],
+      [
+        "10:16",
+        522.83
+      ],
+      [
+        "10:17",
+        522.83
+      ],
+      [
+        "10:18",
+        522.83
+      ],
+      [
+        "10:19",
+        523.33
+      ],
+      [
+        "10:20",
+        522.83
+      ],
+      [
+        "10:21",
+        522.83
+      ],
+      [
+        "10:22",
+        521.83
+      ],
+      [
+        "10:23",
+        521.83
+      ],
+      [
+        "10:24",
+        522.33
+      ],
+      [
+        "10:25",
+        520.33
+      ],
+      [
+        "10:26",
+        521.33
+      ],
+      [
+        "10:27",
+        522.33
+      ],
+      [
+        "10:28",
+        521.83
+      ],
+      [
+        "10:29",
+        521.83
+      ],
+      [
+        "10:30",
+        521.33
+      ],
+      [
+        "10:31",
+        521.83
+      ],
+      [
+        "10:32",
+        521.83
+      ],
+      [
+        "10:33",
+        523.33
+      ],
+      [
+        "10:34",
+        522.33
+      ],
+      [
+        "10:35",
+        521.83
+      ],
+      [
+        "10:36",
+        521.83
+      ],
+      [
+        "10:37",
+        521.83
+      ],
+      [
+        "10:38",
+        521.83
+      ],
+      [
+        "10:39",
+        521.83
+      ],
+      [
+        "10:40",
+        521.83
+      ],
+      [
+        "10:41",
+        521.83
+      ],
+      [
+        "10:42",
+        521.33
+      ],
+      [
+        "10:43",
+        520.83
+      ],
+      [
+        "10:44",
+        521.33
+      ],
+      [
+        "10:45",
+        520.83
+      ],
+      [
+        "10:46",
+        520.83
+      ],
+      [
+        "10:47",
+        520.83
+      ],
+      [
+        "10:48",
+        520.83
+      ],
+      [
+        "10:49",
+        520.33
+      ],
+      [
+        "10:50",
+        520.83
+      ],
+      [
+        "10:51",
+        520.83
+      ],
+      [
+        "10:52",
+        520.83
+      ],
+      [
+        "10:53",
+        521.33
+      ],
+      [
+        "10:54",
+        521.33
+      ],
+      [
+        "10:55",
+        521.33
+      ],
+      [
+        "10:56",
+        521.83
+      ],
+      [
+        "10:57",
+        521.33
+      ],
+      [
+        "10:58",
+        520.83
+      ],
+      [
+        "10:59",
+        519.83
+      ],
+      [
+        "11:00",
+        519.83
+      ],
+      [
+        "11:01",
+        520.33
+      ],
+      [
+        "11:02",
+        519.33
+      ],
+      [
+        "11:03",
+        519.83
+      ],
+      [
+        "11:04",
+        519.83
+      ],
+      [
+        "11:05",
+        519.83
+      ],
+      [
+        "11:06",
+        519.83
+      ],
+      [
+        "11:07",
+        520.83
+      ],
+      [
+        "11:08",
+        520.83
+      ],
+      [
+        "11:09",
+        520.33
+      ],
+      [
+        "11:10",
+        520.33
+      ],
+      [
+        "11:11",
+        520.83
+      ],
+      [
+        "11:12",
+        520.83
+      ],
+      [
+        "11:13",
+        520.33
+      ],
+      [
+        "11:14",
+        520.83
+      ],
+      [
+        "11:15",
+        520.83
+      ],
+      [
+        "11:16",
+        520.83
+      ],
+      [
+        "11:17",
+        521.33
+      ],
+      [
+        "11:18",
+        521.33
+      ],
+      [
+        "11:19",
+        520.83
+      ],
+      [
+        "11:20",
+        521.33
+      ],
+      [
+        "11:21",
+        520.83
+      ],
+      [
+        "11:22",
+        521.33
+      ],
+      [
+        "11:23",
+        521.33
+      ],
+      [
+        "11:24",
+        521.33
+      ],
+      [
+        "11:25",
+        519.83
+      ],
+      [
+        "11:26",
+        520.33
+      ],
+      [
+        "11:27",
+        520.33
+      ],
+      [
+        "11:28",
+        520.83
+      ],
+      [
+        "11:29",
+        519.83
+      ],
+      [
+        "11:30",
+        519.83
+      ],
+      [
+        "11:31",
+        519.83
+      ],
+      [
+        "11:32",
+        519.83
+      ],
+      [
+        "11:33",
+        518.83
+      ],
+      [
+        "11:35",
+        518.33
+      ],
+      [
+        "11:36",
+        519.83
+      ],
+      [
+        "11:37",
+        519.83
+      ],
+      [
+        "11:38",
+        519.33
+      ],
+      [
+        "11:39",
+        518.83
+      ],
+      [
+        "11:40",
+        519.33
+      ],
+      [
+        "11:41",
+        519.33
+      ],
+      [
+        "11:42",
+        518.83
+      ],
+      [
+        "11:43",
+        518.33
+      ],
+      [
+        "11:44",
+        518.83
+      ],
+      [
+        "11:45",
+        518.83
+      ],
+      [
+        "11:46",
+        517.83
+      ],
+      [
+        "11:47",
+        517.83
+      ],
+      [
+        "11:48",
+        517.83
+      ],
+      [
+        "11:49",
+        517.33
+      ],
+      [
+        "11:50",
+        517.83
+      ],
+      [
+        "11:51",
+        518.83
+      ],
+      [
+        "11:52",
+        517.33
+      ],
+      [
+        "11:53",
+        517.83
+      ],
+      [
+        "11:54",
+        517.33
+      ],
+      [
+        "11:55",
+        517.83
+      ],
+      [
+        "11:56",
+        517.33
+      ],
+      [
+        "11:57",
+        517.83
+      ],
+      [
+        "11:58",
+        517.83
+      ],
+      [
+        "11:59",
+        518.83
+      ],
+      [
+        "12:00",
+        518.33
+      ],
+      [
+        "12:01",
+        518.33
+      ],
+      [
+        "12:02",
+        517.83
+      ],
+      [
+        "12:03",
+        517.33
+      ],
+      [
+        "12:04",
+        517.33
+      ],
+      [
+        "12:05",
+        517.83
+      ],
+      [
+        "12:06",
+        517.33
+      ],
+      [
+        "12:07",
+        516.83
+      ],
+      [
+        "12:08",
+        518.33
+      ],
+      [
+        "12:09",
+        517.83
+      ],
+      [
+        "12:10",
+        518.83
+      ],
+      [
+        "12:11",
+        518.33
+      ],
+      [
+        "12:12",
+        518.33
+      ],
+      [
+        "12:13",
+        518.33
+      ],
+      [
+        "12:14",
+        518.83
+      ],
+      [
+        "12:15",
+        518.33
+      ],
+      [
+        "12:16",
+        518.83
+      ],
+      [
+        "12:17",
+        519.83
+      ],
+      [
+        "12:18",
+        519.33
+      ],
+      [
+        "12:19",
+        518.83
+      ],
+      [
+        "12:20",
+        519.83
+      ],
+      [
+        "12:21",
+        519.33
+      ],
+      [
+        "12:22",
+        518.83
+      ],
+      [
+        "12:23",
+        519.33
+      ],
+      [
+        "12:24",
+        519.33
+      ],
+      [
+        "12:25",
+        518.83
+      ],
+      [
+        "12:26",
+        518.83
+      ],
+      [
+        "12:27",
+        518.83
+      ],
+      [
+        "12:28",
+        518.83
+      ],
+      [
+        "12:29",
+        518.83
+      ],
+      [
+        "12:30",
+        518.83
+      ],
+      [
+        "12:31",
+        519.83
+      ],
+      [
+        "12:32",
+        519.83
+      ],
+      [
+        "12:33",
+        518.83
+      ],
+      [
+        "12:34",
+        519.83
+      ],
+      [
+        "12:35",
+        519.33
+      ],
+      [
+        "12:36",
+        519.83
+      ],
+      [
+        "12:37",
+        519.33
+      ],
+      [
+        "12:38",
+        519.33
+      ],
+      [
+        "12:39",
+        519.83
+      ],
+      [
+        "12:40",
+        520.33
+      ],
+      [
+        "12:41",
+        520.33
+      ],
+      [
+        "12:42",
+        520.33
+      ],
+      [
+        "12:43",
+        520.83
+      ],
+      [
+        "12:44",
+        519.83
+      ],
+      [
+        "12:45",
+        519.83
+      ],
+      [
+        "12:46",
+        519.33
+      ],
+      [
+        "12:47",
+        519.83
+      ],
+      [
+        "12:48",
+        520.83
+      ],
+      [
+        "12:49",
+        521.33
+      ],
+      [
+        "12:50",
+        521.83
+      ],
+      [
+        "12:51",
+        522.33
+      ],
+      [
+        "12:52",
+        521.83
+      ],
+      [
+        "12:53",
+        522.83
+      ],
+      [
+        "12:54",
+        522.83
+      ],
+      [
+        "12:55",
+        522.33
+      ],
+      [
+        "12:56",
+        522.83
+      ],
+      [
+        "12:57",
+        522.33
+      ],
+      [
+        "12:58",
+        522.33
+      ],
+      [
+        "12:59",
+        522.83
+      ],
+      [
+        "13:00",
+        521.83
+      ],
+      [
+        "13:01",
+        521.83
+      ],
+      [
+        "13:02",
+        522.33
+      ],
+      [
+        "13:03",
+        522.33
+      ],
+      [
+        "13:04",
+        522.83
+      ],
+      [
+        "13:05",
+        522.33
+      ],
+      [
+        "13:06",
+        522.83
+      ],
+      [
+        "13:07",
+        523.33
+      ],
+      [
+        "13:08",
+        523.33
+      ],
+      [
+        "13:09",
+        523.33
+      ],
+      [
+        "13:10",
+        523.33
+      ],
+      [
+        "13:11",
+        522.83
+      ],
+      [
+        "13:12",
+        523.83
+      ],
+      [
+        "13:13",
+        522.83
+      ],
+      [
+        "13:14",
+        522.83
+      ],
+      [
+        "13:15",
+        522.83
+      ],
+      [
+        "13:16",
+        522.83
+      ],
+      [
+        "13:17",
+        522.83
+      ],
+      [
+        "13:18",
+        523.33
+      ],
+      [
+        "13:19",
+        522.83
+      ],
+      [
+        "13:20",
+        522.83
+      ],
+      [
+        "13:21",
+        522.83
+      ],
+      [
+        "13:22",
+        523.33
+      ],
+      [
+        "13:23",
+        523.33
+      ],
+      [
+        "13:24",
+        523.33
+      ],
+      [
+        "13:25",
+        523.33
+      ],
+      [
+        "13:26",
+        522.33
+      ],
+      [
+        "13:27",
+        522.83
+      ],
+      [
+        "13:28",
+        522.83
+      ],
+      [
+        "13:29",
+        521.83
+      ],
+      [
+        "13:30",
+        522.83
+      ],
+      [
+        "13:31",
+        522.33
+      ],
+      [
+        "13:32",
+        522.83
+      ],
+      [
+        "13:33",
+        522.83
+      ],
+      [
+        "13:34",
+        522.83
+      ],
+      [
+        "13:35",
+        522.83
+      ],
+      [
+        "13:36",
+        523.33
+      ],
+      [
+        "13:37",
+        523.33
+      ],
+      [
+        "13:38",
+        523.83
+      ],
+      [
+        "13:39",
+        523.83
+      ],
+      [
+        "13:40",
+        523.33
+      ],
+      [
+        "13:41",
+        522.83
+      ],
+      [
+        "13:42",
+        523.33
+      ],
+      [
+        "13:43",
+        523.83
+      ],
+      [
+        "13:44",
+        523.33
+      ],
+      [
+        "13:45",
+        523.33
+      ],
+      [
+        "13:46",
+        523.33
+      ],
+      [
+        "13:47",
+        522.33
+      ],
+      [
+        "13:48",
+        523.33
+      ],
+      [
+        "13:49",
+        523.33
+      ],
+      [
+        "13:50",
+        523.33
+      ],
+      [
+        "13:51",
+        523.33
+      ],
+      [
+        "13:52",
+        523.33
+      ],
+      [
+        "13:53",
+        522.33
+      ],
+      [
+        "13:54",
+        522.83
+      ],
+      [
+        "13:55",
+        522.83
+      ],
+      [
+        "13:56",
+        522.33
+      ],
+      [
+        "13:57",
+        522.83
+      ],
+      [
+        "13:58",
+        522.83
+      ],
+      [
+        "13:59",
+        522.83
+      ],
+      [
+        "14:00",
+        522.83
+      ],
+      [
+        "14:01",
+        522.33
+      ],
+      [
+        "14:02",
+        522.33
+      ],
+      [
+        "14:03",
+        522.33
+      ],
+      [
+        "14:04",
+        522.33
+      ],
+      [
+        "14:05",
+        522.83
+      ],
+      [
+        "14:06",
+        522.83
+      ],
+      [
+        "14:07",
+        522.83
+      ],
+      [
+        "14:08",
+        523.83
+      ],
+      [
+        "14:09",
+        523.33
+      ],
+      [
+        "14:10",
+        523.33
+      ],
+      [
+        "14:11",
+        523.33
+      ],
+      [
+        "14:12",
+        523.33
+      ],
+      [
+        "14:13",
+        523.83
+      ],
+      [
+        "14:14",
+        524.33
+      ],
+      [
+        "14:15",
+        523.83
+      ],
+      [
+        "14:17",
+        523.83
+      ],
+      [
+        "14:18",
+        524.83
+      ],
+      [
+        "14:19",
+        524.33
+      ],
+      [
+        "14:20",
+        524.33
+      ],
+      [
+        "14:21",
+        524.83
+      ],
+      [
+        "14:22",
+        524.83
+      ],
+      [
+        "14:23",
+        524.83
+      ],
+      [
+        "14:24",
+        524.33
+      ],
+      [
+        "14:25",
+        524.33
+      ],
+      [
+        "14:27",
+        523.83
+      ],
+      [
+        "14:28",
+        523.83
+      ],
+      [
+        "14:29",
+        523.83
+      ],
+      [
+        "14:30",
+        523.83
+      ],
+      [
+        "14:32",
+        523.83
+      ],
+      [
+        "14:33",
+        523.83
+      ],
+      [
+        "14:34",
+        524.83
+      ],
+      [
+        "14:35",
+        523.83
+      ],
+      [
+        "14:36",
+        523.83
+      ],
+      [
+        "14:37",
+        523.83
+      ],
+      [
+        "14:38",
+        523.83
+      ],
+      [
+        "14:39",
+        524.33
+      ],
+      [
+        "14:40",
+        524.33
+      ],
+      [
+        "14:41",
+        523.83
+      ],
+      [
+        "14:42",
+        524.33
+      ],
+      [
+        "14:43",
+        523.83
+      ],
+      [
+        "14:44",
+        523.83
+      ],
+      [
+        "14:45",
+        523.33
+      ],
+      [
+        "14:46",
+        523.33
+      ],
+      [
+        "14:47",
+        523.83
+      ],
+      [
+        "14:48",
+        522.83
+      ],
+      [
+        "14:49",
+        523.33
+      ],
+      [
+        "14:50",
+        523.33
+      ],
+      [
+        "14:51",
+        522.83
+      ],
+      [
+        "14:52",
+        523.33
+      ],
+      [
+        "14:53",
+        523.83
+      ],
+      [
+        "14:54",
+        523.83
+      ],
+      [
+        "14:55",
+        522.83
+      ],
+      [
+        "14:56",
+        522.83
+      ],
+      [
+        "15:00",
+        522.83
+      ],
+      [
+        "15:02",
+        522.83
+      ],
+      [
+        "15:03",
+        523.33
+      ],
+      [
+        "15:04",
+        523.83
+      ],
+      [
+        "15:05",
+        523.83
+      ],
+      [
+        "15:06",
+        523.83
+      ],
+      [
+        "15:12",
+        523.83
+      ],
+      [
+        "15:13",
+        524.33
+      ],
+      [
+        "15:14",
+        523.33
+      ],
+      [
+        "15:15",
+        523.33
+      ],
+      [
+        "15:16",
+        524.33
+      ],
+      [
+        "15:17",
+        522.83
+      ],
+      [
+        "15:18",
+        523.33
+      ],
+      [
+        "15:19",
+        524.33
+      ],
+      [
+        "15:20",
+        524.83
+      ],
+      [
+        "15:21",
+        524.33
+      ],
+      [
+        "15:22",
+        524.83
+      ],
+      [
+        "15:23",
+        524.33
+      ],
+      [
+        "15:24",
+        523.83
+      ],
+      [
+        "15:25",
+        523.83
+      ],
+      [
+        "15:26",
+        523.83
+      ],
+      [
+        "15:27",
+        523.83
+      ],
+      [
+        "15:28",
+        522.83
+      ],
+      [
+        "15:29",
+        521.83
+      ],
+      [
+        "15:30",
+        523.33
+      ],
+      [
+        "15:31",
+        522.83
+      ],
+      [
+        "15:32",
+        522.83
+      ],
+      [
+        "15:33",
+        522.33
+      ],
+      [
+        "15:34",
+        522.83
+      ],
+      [
+        "15:35",
+        522.83
+      ],
+      [
+        "15:36",
+        522.33
+      ],
+      [
+        "15:37",
+        522.33
+      ],
+      [
+        "15:38",
+        522.83
+      ],
+      [
+        "15:39",
+        522.83
+      ],
+      [
+        "15:45",
+        522.83
+      ],
+      [
+        "15:46",
+        523.33
+      ],
+      [
+        "15:47",
+        523.83
+      ],
+      [
+        "15:48",
+        524.33
+      ],
+      [
+        "15:49",
+        524.33
+      ],
+      [
+        "15:50",
+        524.83
+      ],
+      [
+        "15:51",
+        524.33
+      ],
+      [
+        "15:52",
+        524.83
+      ],
+      [
+        "15:53",
+        523.83
+      ],
+      [
+        "15:54",
+        524.83
+      ],
+      [
+        "15:55",
+        524.83
+      ],
+      [
+        "15:56",
+        524.83
+      ],
+      [
+        "15:57",
+        524.83
+      ],
+      [
+        "15:58",
+        523.83
+      ],
+      [
+        "15:59",
+        524.33
+      ],
+      [
+        "16:00",
+        523.83
+      ],
+      [
+        "16:04",
+        523.83
+      ],
+      [
+        "16:15",
+        525.33
+      ],
+      [
+        "16:30",
+        525.33
+      ],
+      [
+        "16:45",
+        525.33
+      ],
+      [
+        "17:00",
+        525.33
+      ],
+      [
+        "17:15",
+        525.33
+      ],
+      [
+        "17:30",
+        525.33
+      ],
+      [
+        "17:45",
+        525.33
+      ],
+      [
+        "18:00",
+        525.33
+      ],
+      [
+        "18:15",
+        525.33
+      ],
+      [
+        "18:30",
+        525.33
+      ],
+      [
+        "18:45",
+        525.33
+      ],
+      [
+        "18:46",
+        525.33
+      ],
+      [
+        "19:00",
+        525.33
+      ],
+      [
+        "19:15",
+        525.33
+      ],
+      [
+        "19:30",
+        525.33
+      ],
+      [
+        "19:42",
+        525.33
+      ],
+      [
+        "19:45",
+        525.33
+      ]
+    ]
+  },
+  "pnl_history": {
+    "date": "2026-12-18",
+    "series": {
+      "10": [
+        [
+          "07:00",
+          -1.0
+        ],
+        [
+          "07:15",
+          -1.0
+        ],
+        [
+          "07:30",
+          -3.0
+        ],
+        [
+          "07:45",
+          -0.5
+        ],
+        [
+          "08:00",
+          -0.5
+        ],
+        [
+          "08:15",
+          0.0
+        ],
+        [
+          "08:30",
+          0.5
+        ],
+        [
+          "08:45",
+          -2.0
+        ],
+        [
+          "09:00",
+          -1.0
+        ],
+        [
+          "09:01",
+          1.5
+        ],
+        [
+          "09:02",
+          -0.5
+        ],
+        [
+          "09:03",
+          -0.5
+        ],
+        [
+          "09:04",
+          -0.5
+        ],
+        [
+          "09:05",
+          -0.5
+        ],
+        [
+          "09:06",
+          -0.5
+        ],
+        [
+          "09:07",
+          -0.5
+        ],
+        [
+          "09:08",
+          -1.0
+        ],
+        [
+          "09:09",
+          -1.5
+        ],
+        [
+          "09:10",
+          -1.0
+        ],
+        [
+          "09:11",
+          -1.0
+        ],
+        [
+          "09:12",
+          -1.0
+        ],
+        [
+          "09:13",
+          -0.5
+        ],
+        [
+          "09:14",
+          -0.5
+        ],
+        [
+          "09:15",
+          0.0
+        ],
+        [
+          "09:16",
+          -1.0
+        ],
+        [
+          "09:17",
+          -1.0
+        ],
+        [
+          "09:18",
+          -1.5
+        ],
+        [
+          "09:19",
+          -1.5
+        ],
+        [
+          "09:20",
+          -1.5
+        ],
+        [
+          "09:21",
+          -1.5
+        ],
+        [
+          "09:22",
+          -1.5
+        ],
+        [
+          "09:23",
+          -2.0
+        ],
+        [
+          "09:30",
+          1.0
+        ],
+        [
+          "09:31",
+          0.5
+        ],
+        [
+          "09:32",
+          0.5
+        ],
+        [
+          "09:33",
+          0.0
+        ],
+        [
+          "09:34",
+          0.5
+        ],
+        [
+          "09:35",
+          -0.5
+        ],
+        [
+          "09:36",
+          -2.0
+        ],
+        [
+          "09:37",
+          -2.0
+        ],
+        [
+          "09:38",
+          -2.5
+        ],
+        [
+          "09:39",
+          -1.5
+        ],
+        [
+          "09:40",
+          -3.0
+        ],
+        [
+          "09:41",
+          -2.5
+        ],
+        [
+          "09:42",
+          -3.0
+        ],
+        [
+          "09:43",
+          -2.5
+        ],
+        [
+          "09:44",
+          -2.5
+        ],
+        [
+          "09:45",
+          -2.5
+        ],
+        [
+          "09:46",
+          -2.5
+        ],
+        [
+          "09:47",
+          -4.0
+        ],
+        [
+          "09:48",
+          -3.5
+        ],
+        [
+          "09:49",
+          -4.0
+        ],
+        [
+          "09:50",
+          -3.0
+        ],
+        [
+          "09:51",
+          -3.5
+        ],
+        [
+          "09:52",
+          -3.5
+        ],
+        [
+          "09:53",
+          -4.0
+        ],
+        [
+          "09:54",
+          -4.0
+        ],
+        [
+          "09:55",
+          -2.0
+        ],
+        [
+          "09:56",
+          -3.5
+        ],
+        [
+          "09:57",
+          -2.5
+        ],
+        [
+          "09:58",
+          -3.0
+        ],
+        [
+          "09:59",
+          -2.5
+        ],
+        [
+          "10:01",
+          -2.0
+        ],
+        [
+          "10:02",
+          -2.5
+        ],
+        [
+          "10:03",
+          -1.5
+        ],
+        [
+          "10:04",
+          -2.0
+        ],
+        [
+          "10:05",
+          -1.5
+        ],
+        [
+          "10:06",
+          -2.0
+        ],
+        [
+          "10:07",
+          -2.0
+        ],
+        [
+          "10:08",
+          -3.5
+        ],
+        [
+          "10:09",
+          -3.0
+        ],
+        [
+          "10:10",
+          -4.0
+        ],
+        [
+          "10:11",
+          -3.5
+        ],
+        [
+          "10:12",
+          -4.0
+        ],
+        [
+          "10:13",
+          -3.0
+        ],
+        [
+          "10:14",
+          -4.0
+        ],
+        [
+          "10:15",
+          -3.0
+        ],
+        [
+          "10:16",
+          -3.0
+        ],
+        [
+          "10:17",
+          -3.0
+        ],
+        [
+          "10:18",
+          -3.0
+        ],
+        [
+          "10:19",
+          -2.5
+        ],
+        [
+          "10:20",
+          -3.0
+        ],
+        [
+          "10:21",
+          -3.0
+        ],
+        [
+          "10:22",
+          -4.0
+        ],
+        [
+          "10:23",
+          -4.0
+        ],
+        [
+          "10:24",
+          -3.5
+        ],
+        [
+          "10:25",
+          -5.5
+        ],
+        [
+          "10:26",
+          -4.5
+        ],
+        [
+          "10:27",
+          -3.5
+        ],
+        [
+          "10:28",
+          -4.0
+        ],
+        [
+          "10:29",
+          -4.0
+        ],
+        [
+          "10:30",
+          -4.5
+        ],
+        [
+          "10:31",
+          -4.0
+        ],
+        [
+          "10:32",
+          -4.0
+        ],
+        [
+          "10:33",
+          -2.5
+        ],
+        [
+          "10:34",
+          -3.5
+        ],
+        [
+          "10:35",
+          -4.0
+        ],
+        [
+          "10:36",
+          -4.0
+        ],
+        [
+          "10:37",
+          -4.0
+        ],
+        [
+          "10:38",
+          -4.0
+        ],
+        [
+          "10:39",
+          -4.0
+        ],
+        [
+          "10:40",
+          -4.0
+        ],
+        [
+          "10:41",
+          -4.0
+        ],
+        [
+          "10:42",
+          -4.5
+        ],
+        [
+          "10:43",
+          -5.0
+        ],
+        [
+          "10:44",
+          -4.5
+        ],
+        [
+          "10:45",
+          -5.0
+        ],
+        [
+          "10:46",
+          -5.0
+        ],
+        [
+          "10:47",
+          -5.0
+        ],
+        [
+          "10:48",
+          -5.0
+        ],
+        [
+          "10:49",
+          -5.5
+        ],
+        [
+          "10:50",
+          -5.0
+        ],
+        [
+          "10:51",
+          -5.0
+        ],
+        [
+          "10:52",
+          -5.0
+        ],
+        [
+          "10:53",
+          -4.5
+        ],
+        [
+          "10:54",
+          -4.5
+        ],
+        [
+          "10:55",
+          -4.5
+        ],
+        [
+          "10:56",
+          -4.0
+        ],
+        [
+          "10:57",
+          -4.5
+        ],
+        [
+          "10:58",
+          -5.0
+        ],
+        [
+          "10:59",
+          -6.0
+        ],
+        [
+          "11:00",
+          -6.0
+        ],
+        [
+          "11:01",
+          -5.5
+        ],
+        [
+          "11:02",
+          -6.5
+        ],
+        [
+          "11:03",
+          -6.0
+        ],
+        [
+          "11:04",
+          -6.0
+        ],
+        [
+          "11:05",
+          -6.0
+        ],
+        [
+          "11:06",
+          -6.0
+        ],
+        [
+          "11:07",
+          -5.0
+        ],
+        [
+          "11:08",
+          -5.0
+        ],
+        [
+          "11:09",
+          -5.5
+        ],
+        [
+          "11:10",
+          -5.5
+        ],
+        [
+          "11:11",
+          -5.0
+        ],
+        [
+          "11:12",
+          -5.0
+        ],
+        [
+          "11:13",
+          -5.5
+        ],
+        [
+          "11:14",
+          -5.0
+        ],
+        [
+          "11:15",
+          -5.0
+        ],
+        [
+          "11:16",
+          -5.0
+        ],
+        [
+          "11:17",
+          -4.5
+        ],
+        [
+          "11:18",
+          -4.5
+        ],
+        [
+          "11:19",
+          -5.0
+        ],
+        [
+          "11:20",
+          -4.5
+        ],
+        [
+          "11:21",
+          -5.0
+        ],
+        [
+          "11:22",
+          -4.5
+        ],
+        [
+          "11:23",
+          -4.5
+        ],
+        [
+          "11:24",
+          -4.5
+        ],
+        [
+          "11:25",
+          -6.0
+        ],
+        [
+          "11:26",
+          -5.5
+        ],
+        [
+          "11:27",
+          -5.5
+        ],
+        [
+          "11:28",
+          -5.0
+        ],
+        [
+          "11:29",
+          -6.0
+        ],
+        [
+          "11:30",
+          -6.0
+        ],
+        [
+          "11:31",
+          -6.0
+        ],
+        [
+          "11:32",
+          -6.0
+        ],
+        [
+          "11:33",
+          -7.0
+        ],
+        [
+          "11:35",
+          -7.5
+        ],
+        [
+          "11:36",
+          -6.0
+        ],
+        [
+          "11:37",
+          -6.0
+        ],
+        [
+          "11:38",
+          -6.5
+        ],
+        [
+          "11:39",
+          -7.0
+        ],
+        [
+          "11:40",
+          -6.5
+        ],
+        [
+          "11:41",
+          -6.5
+        ],
+        [
+          "11:42",
+          -7.0
+        ],
+        [
+          "11:43",
+          -7.5
+        ],
+        [
+          "11:44",
+          -7.0
+        ],
+        [
+          "11:45",
+          -7.0
+        ],
+        [
+          "11:46",
+          -8.0
+        ],
+        [
+          "11:47",
+          -8.0
+        ],
+        [
+          "11:48",
+          -8.0
+        ],
+        [
+          "11:49",
+          -8.5
+        ],
+        [
+          "11:50",
+          -8.0
+        ],
+        [
+          "11:51",
+          -7.0
+        ],
+        [
+          "11:52",
+          -8.5
+        ],
+        [
+          "11:53",
+          -8.0
+        ],
+        [
+          "11:54",
+          -8.5
+        ],
+        [
+          "11:55",
+          -8.0
+        ],
+        [
+          "11:56",
+          -8.5
+        ],
+        [
+          "11:57",
+          -8.0
+        ],
+        [
+          "11:58",
+          -8.0
+        ],
+        [
+          "11:59",
+          -7.0
+        ],
+        [
+          "12:00",
+          -7.5
+        ],
+        [
+          "12:01",
+          -7.5
+        ],
+        [
+          "12:02",
+          -8.0
+        ],
+        [
+          "12:03",
+          -8.5
+        ],
+        [
+          "12:04",
+          -8.5
+        ],
+        [
+          "12:05",
+          -8.0
+        ],
+        [
+          "12:06",
+          -8.5
+        ],
+        [
+          "12:07",
+          -9.0
+        ],
+        [
+          "12:08",
+          -7.5
+        ],
+        [
+          "12:09",
+          -8.0
+        ],
+        [
+          "12:10",
+          -7.0
+        ],
+        [
+          "12:11",
+          -7.5
+        ],
+        [
+          "12:12",
+          -7.5
+        ],
+        [
+          "12:13",
+          -7.5
+        ],
+        [
+          "12:14",
+          -7.0
+        ],
+        [
+          "12:15",
+          -7.5
+        ],
+        [
+          "12:16",
+          -7.0
+        ],
+        [
+          "12:17",
+          -6.0
+        ],
+        [
+          "12:18",
+          -6.5
+        ],
+        [
+          "12:19",
+          -7.0
+        ],
+        [
+          "12:20",
+          -6.0
+        ],
+        [
+          "12:21",
+          -6.5
+        ],
+        [
+          "12:22",
+          -7.0
+        ],
+        [
+          "12:23",
+          -6.5
+        ],
+        [
+          "12:24",
+          -6.5
+        ],
+        [
+          "12:25",
+          -7.0
+        ],
+        [
+          "12:26",
+          -7.0
+        ],
+        [
+          "12:27",
+          -7.0
+        ],
+        [
+          "12:28",
+          -7.0
+        ],
+        [
+          "12:29",
+          -7.0
+        ],
+        [
+          "12:30",
+          -7.0
+        ],
+        [
+          "12:31",
+          -6.0
+        ],
+        [
+          "12:32",
+          -6.0
+        ],
+        [
+          "12:33",
+          -7.0
+        ],
+        [
+          "12:34",
+          -6.0
+        ],
+        [
+          "12:35",
+          -6.5
+        ],
+        [
+          "12:36",
+          -6.0
+        ],
+        [
+          "12:37",
+          -6.5
+        ],
+        [
+          "12:38",
+          -6.5
+        ],
+        [
+          "12:39",
+          -6.0
+        ],
+        [
+          "12:40",
+          -5.5
+        ],
+        [
+          "12:41",
+          -5.5
+        ],
+        [
+          "12:42",
+          -5.5
+        ],
+        [
+          "12:43",
+          -5.0
+        ],
+        [
+          "12:44",
+          -6.0
+        ],
+        [
+          "12:45",
+          -6.0
+        ],
+        [
+          "12:46",
+          -6.5
+        ],
+        [
+          "12:47",
+          -6.0
+        ],
+        [
+          "12:48",
+          -5.0
+        ],
+        [
+          "12:49",
+          -4.5
+        ],
+        [
+          "12:50",
+          -4.0
+        ],
+        [
+          "12:51",
+          -3.5
+        ],
+        [
+          "12:52",
+          -4.0
+        ],
+        [
+          "12:53",
+          -3.0
+        ],
+        [
+          "12:54",
+          -3.0
+        ],
+        [
+          "12:55",
+          -3.5
+        ],
+        [
+          "12:56",
+          -3.0
+        ],
+        [
+          "12:57",
+          -3.5
+        ],
+        [
+          "12:58",
+          -3.5
+        ],
+        [
+          "12:59",
+          -3.0
+        ],
+        [
+          "13:00",
+          -4.0
+        ],
+        [
+          "13:01",
+          -4.0
+        ],
+        [
+          "13:02",
+          -3.5
+        ],
+        [
+          "13:03",
+          -3.5
+        ],
+        [
+          "13:04",
+          -3.0
+        ],
+        [
+          "13:05",
+          -3.5
+        ],
+        [
+          "13:06",
+          -3.0
+        ],
+        [
+          "13:07",
+          -2.5
+        ],
+        [
+          "13:08",
+          -2.5
+        ],
+        [
+          "13:09",
+          -2.5
+        ],
+        [
+          "13:10",
+          -2.5
+        ],
+        [
+          "13:11",
+          -3.0
+        ],
+        [
+          "13:12",
+          -2.0
+        ],
+        [
+          "13:13",
+          -3.0
+        ],
+        [
+          "13:14",
+          -3.0
+        ],
+        [
+          "13:15",
+          -3.0
+        ],
+        [
+          "13:16",
+          -3.0
+        ],
+        [
+          "13:17",
+          -3.0
+        ],
+        [
+          "13:18",
+          -2.5
+        ],
+        [
+          "13:19",
+          -3.0
+        ],
+        [
+          "13:20",
+          -3.0
+        ],
+        [
+          "13:21",
+          -3.0
+        ],
+        [
+          "13:22",
+          -2.5
+        ],
+        [
+          "13:23",
+          -2.5
+        ],
+        [
+          "13:24",
+          -2.5
+        ],
+        [
+          "13:25",
+          -2.5
+        ],
+        [
+          "13:26",
+          -3.5
+        ],
+        [
+          "13:27",
+          -3.0
+        ],
+        [
+          "13:28",
+          -3.0
+        ],
+        [
+          "13:29",
+          -4.0
+        ],
+        [
+          "13:30",
+          -3.0
+        ],
+        [
+          "13:31",
+          -3.5
+        ],
+        [
+          "13:32",
+          -3.0
+        ],
+        [
+          "13:33",
+          -3.0
+        ],
+        [
+          "13:34",
+          -3.0
+        ],
+        [
+          "13:35",
+          -3.0
+        ],
+        [
+          "13:36",
+          -2.5
+        ],
+        [
+          "13:37",
+          -2.5
+        ],
+        [
+          "13:38",
+          -2.0
+        ],
+        [
+          "13:39",
+          -2.0
+        ],
+        [
+          "13:40",
+          -2.5
+        ],
+        [
+          "13:41",
+          -3.0
+        ],
+        [
+          "13:42",
+          -2.5
+        ],
+        [
+          "13:43",
+          -2.0
+        ],
+        [
+          "13:44",
+          -2.5
+        ],
+        [
+          "13:45",
+          -2.5
+        ],
+        [
+          "13:46",
+          -2.5
+        ],
+        [
+          "13:47",
+          -3.5
+        ],
+        [
+          "13:48",
+          -2.5
+        ],
+        [
+          "13:49",
+          -2.5
+        ],
+        [
+          "13:50",
+          -2.5
+        ],
+        [
+          "13:51",
+          -2.5
+        ],
+        [
+          "13:52",
+          -2.5
+        ],
+        [
+          "13:53",
+          -3.5
+        ],
+        [
+          "13:54",
+          -3.0
+        ],
+        [
+          "13:55",
+          -3.0
+        ],
+        [
+          "13:56",
+          -3.5
+        ],
+        [
+          "13:57",
+          -3.0
+        ],
+        [
+          "13:58",
+          -3.0
+        ],
+        [
+          "13:59",
+          -3.0
+        ],
+        [
+          "14:00",
+          -3.0
+        ],
+        [
+          "14:01",
+          -3.5
+        ],
+        [
+          "14:02",
+          -3.5
+        ],
+        [
+          "14:03",
+          -3.5
+        ],
+        [
+          "14:04",
+          -3.5
+        ],
+        [
+          "14:05",
+          -3.0
+        ],
+        [
+          "14:06",
+          -3.0
+        ],
+        [
+          "14:07",
+          -3.0
+        ],
+        [
+          "14:08",
+          -2.0
+        ],
+        [
+          "14:09",
+          -2.5
+        ],
+        [
+          "14:10",
+          -2.5
+        ],
+        [
+          "14:11",
+          -2.5
+        ],
+        [
+          "14:12",
+          -2.5
+        ],
+        [
+          "14:13",
+          -2.0
+        ],
+        [
+          "14:14",
+          -1.5
+        ],
+        [
+          "14:15",
+          -2.0
+        ],
+        [
+          "14:17",
+          -2.0
+        ],
+        [
+          "14:18",
+          -1.0
+        ],
+        [
+          "14:19",
+          -1.5
+        ],
+        [
+          "14:20",
+          -1.5
+        ],
+        [
+          "14:21",
+          -1.0
+        ],
+        [
+          "14:22",
+          -1.0
+        ],
+        [
+          "14:23",
+          -1.0
+        ],
+        [
+          "14:24",
+          -1.5
+        ],
+        [
+          "14:25",
+          -1.5
+        ],
+        [
+          "14:27",
+          -2.0
+        ],
+        [
+          "14:28",
+          -2.0
+        ],
+        [
+          "14:29",
+          -2.0
+        ],
+        [
+          "14:30",
+          -2.0
+        ],
+        [
+          "14:32",
+          -2.0
+        ],
+        [
+          "14:33",
+          -2.0
+        ],
+        [
+          "14:34",
+          -1.0
+        ],
+        [
+          "14:35",
+          -2.0
+        ],
+        [
+          "14:36",
+          -2.0
+        ],
+        [
+          "14:37",
+          -2.0
+        ],
+        [
+          "14:38",
+          -2.0
+        ],
+        [
+          "14:39",
+          -1.5
+        ],
+        [
+          "14:40",
+          -1.5
+        ],
+        [
+          "14:41",
+          -2.0
+        ],
+        [
+          "14:42",
+          -1.5
+        ],
+        [
+          "14:43",
+          -2.0
+        ],
+        [
+          "14:44",
+          -2.0
+        ],
+        [
+          "14:45",
+          -2.5
+        ],
+        [
+          "14:46",
+          -2.5
+        ],
+        [
+          "14:47",
+          -2.0
+        ],
+        [
+          "14:48",
+          -3.0
+        ],
+        [
+          "14:49",
+          -2.5
+        ],
+        [
+          "14:50",
+          -2.5
+        ],
+        [
+          "14:51",
+          -3.0
+        ],
+        [
+          "14:52",
+          -2.5
+        ],
+        [
+          "14:53",
+          -2.0
+        ],
+        [
+          "14:54",
+          -2.0
+        ],
+        [
+          "14:55",
+          -3.0
+        ],
+        [
+          "14:56",
+          -3.0
+        ],
+        [
+          "15:00",
+          -3.0
+        ],
+        [
+          "15:02",
+          -3.0
+        ],
+        [
+          "15:03",
+          -2.5
+        ],
+        [
+          "15:04",
+          -2.0
+        ],
+        [
+          "15:05",
+          -2.0
+        ],
+        [
+          "15:06",
+          -2.0
+        ],
+        [
+          "15:12",
+          -2.0
+        ],
+        [
+          "15:13",
+          -1.5
+        ],
+        [
+          "15:14",
+          -2.5
+        ],
+        [
+          "15:15",
+          -2.5
+        ],
+        [
+          "15:16",
+          -1.5
+        ],
+        [
+          "15:17",
+          -3.0
+        ],
+        [
+          "15:18",
+          -2.5
+        ],
+        [
+          "15:19",
+          -1.5
+        ],
+        [
+          "15:20",
+          -1.0
+        ],
+        [
+          "15:21",
+          -1.5
+        ],
+        [
+          "15:22",
+          -1.0
+        ],
+        [
+          "15:23",
+          -1.5
+        ],
+        [
+          "15:24",
+          -2.0
+        ],
+        [
+          "15:25",
+          -2.0
+        ],
+        [
+          "15:26",
+          -2.0
+        ],
+        [
+          "15:27",
+          -2.0
+        ],
+        [
+          "15:28",
+          -3.0
+        ],
+        [
+          "15:29",
+          -4.0
+        ],
+        [
+          "15:30",
+          -2.5
+        ],
+        [
+          "15:31",
+          -3.0
+        ],
+        [
+          "15:32",
+          -3.0
+        ],
+        [
+          "15:33",
+          -3.5
+        ],
+        [
+          "15:34",
+          -3.0
+        ],
+        [
+          "15:35",
+          -3.0
+        ],
+        [
+          "15:36",
+          -3.5
+        ],
+        [
+          "15:37",
+          -3.5
+        ],
+        [
+          "15:38",
+          -3.0
+        ],
+        [
+          "15:39",
+          -3.0
+        ],
+        [
+          "15:45",
+          -3.0
+        ],
+        [
+          "15:46",
+          -2.5
+        ],
+        [
+          "15:47",
+          -2.0
+        ],
+        [
+          "15:48",
+          -1.5
+        ],
+        [
+          "15:49",
+          -1.5
+        ],
+        [
+          "15:50",
+          -1.0
+        ],
+        [
+          "15:51",
+          -1.5
+        ],
+        [
+          "15:52",
+          -1.0
+        ],
+        [
+          "15:53",
+          -2.0
+        ],
+        [
+          "15:54",
+          -1.0
+        ],
+        [
+          "15:55",
+          -1.0
+        ],
+        [
+          "15:56",
+          -1.0
+        ],
+        [
+          "15:57",
+          -1.0
+        ],
+        [
+          "15:58",
+          -2.0
+        ],
+        [
+          "15:59",
+          -1.5
+        ],
+        [
+          "16:00",
+          -2.0
+        ],
+        [
+          "16:04",
+          -2.0
+        ],
+        [
+          "16:15",
+          -0.5
+        ],
+        [
+          "16:30",
+          -0.5
+        ],
+        [
+          "16:45",
+          -0.5
+        ],
+        [
+          "17:00",
+          -0.5
+        ],
+        [
+          "17:15",
+          -0.5
+        ],
+        [
+          "17:30",
+          -0.5
+        ],
+        [
+          "17:45",
+          -0.5
+        ],
+        [
+          "18:00",
+          -0.5
+        ],
+        [
+          "18:15",
+          -0.5
+        ],
+        [
+          "18:30",
+          -0.5
+        ],
+        [
+          "18:45",
+          -0.5
+        ],
+        [
+          "18:46",
+          -0.5
+        ],
+        [
+          "19:00",
+          -0.5
+        ],
+        [
+          "19:15",
+          -0.5
+        ],
+        [
+          "19:30",
+          -0.5
+        ],
+        [
+          "19:42",
+          -0.5
+        ],
+        [
+          "19:45",
+          -0.5
+        ]
+      ]
+    }
+  },
+  "stats": {
+    "trades": 7,
+    "win_rate": 57.1,
+    "avg_win": 22.4,
+    "avg_loss": -11.85,
+    "expectancy": 7.72,
+    "breakeven_win_rate": 34.6,
+    "profit_factor": 2.52,
+    "total": 54.04,
+    "slippage_avg": -0.93,
+    "slippage_total": -7.48,
+    "fills": 8,
+    "excluded": 2
+  },
+  "closed": [
+    {
+      "id": 9,
+      "ticker": "SPY",
+      "label": "SPY 712/713 bull call",
+      "closed_at": "2026-12-17T19:43:17+00:00",
+      "realized": 55.0,
+      "exit_reason": "target",
+      "credit": 0.4,
+      "debit": 0.95,
+      "mode": "paper",
+      "sleeve": "zerodte",
+      "structure": "bull_call",
+      "kind": "debit",
+      "qty": 1,
+      "shares": null,
+      "max_loss": 40.0,
+      "expiration": "2026-12-17",
+      "stop_price": null,
+      "target_price": null,
+      "stop": 0.0,
+      "target": 57.0,
+      "tp_stage": 1,
+      "detail": {
+        "opened_at": "2026-12-17T15:02:31+00:00",
+        "closed_at": "2026-12-17T19:43:17+00:00",
+        "planned": 0.47,
+        "fill": 0.4,
+        "fill_model": "live",
+        "slippage": -0.07,
+        "close_price": 0.95,
+        "legs": [
+          {
+            "occ": "SPY261217C00712000",
+            "type": "call",
+            "strike": 712.0,
+            "side": "long"
+          },
+          {
+            "occ": "SPY261217C00713000",
+            "type": "call",
+            "strike": 713.0,
+            "side": "short"
+          }
+        ],
+        "max_profit": 60.0,
+        "stop_at": 0.0,
+        "target_at": 57.0,
+        "exit_dte": -1,
+        "hold_until": null,
+        "width": 1.0,
+        "orig_qty": 1,
+        "banked": 0.0,
+        "underlying": null,
+        "value_now": null,
+        "why": "SPY 711.47 broke its opening range high 711.03 and is above VWAP. Buy the 712 call, sell the 713, expiring today. +50% / -50% of the debit, out by 3:30 PM.",
+        "technicals": "Broke the 30-min range high 711.03, above VWAP 708.04, daily trend mixed",
+        "liquidity": "712C OI 6136 vol 105509 1.62/1.63; 713C OI 2945 vol 58357 1.15/1.16",
+        "pop": 0.03,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 1 0dte slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$47 vs $48 cap (10%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "ETF, no earnings"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "SPY 711.47 broke its opening range high 711.03 and is above VWAP. Buy the 712 call, sell the 713, expiring today. +50% / -50% of the debit, out by 3:30 PM."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "None pts. Broke the 30-min range high 711.03, above VWAP 708.04, daily trend mixed"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "712C OI 6136 vol 105509 1.62/1.63; 713C OI 2945 vol 58357 1.15/1.16"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$141 at risk after this trade vs $288 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-17T15:02:31+00:00",
+        "ta_score": null,
+        "events": [
+          {
+            "at": "2026-12-17T19:43:17+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (target): SPY 712/713 bull call sold at the bid $0.95, +55"
+          },
+          {
+            "at": "2026-12-17T19:43:16+00:00",
+            "agent": "Risk and journal",
+            "text": "TARGET HIT on SPY 712/713 bull call: +$58. Close to lock it in."
+          },
+          {
+            "at": "2026-12-17T15:10:29+00:00",
+            "agent": "Risk and journal",
+            "text": "TP1 hit on SPY 712/713 bull call: too small to split, stop up to breakeven."
+          },
+          {
+            "at": "2026-12-17T15:03:32+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill (live prices): SPY 712/713 bull call at $0.40 at the market"
+          },
+          {
+            "at": "2026-12-17T15:02:31+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: SPY bull call (0dte)"
+          },
+          {
+            "at": "2026-12-17T15:02:31+00:00",
+            "agent": "Main agent",
+            "text": "Paper order placed: SPY 712/713 bull call at $0.47 debit"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ticker": "FLNC",
+      "label": "FLNC x12 shares",
+      "closed_at": "2026-12-17T16:19:24+00:00",
+      "realized": 12.6,
+      "exit_reason": "paused",
+      "credit": 5.9,
+      "debit": 6.55,
+      "mode": "paper",
+      "sleeve": "momentum",
+      "structure": "stock",
+      "kind": "stock",
+      "qty": 12,
+      "shares": 12,
+      "max_loss": 2.88,
+      "expiration": "2026-12-23",
+      "stop_price": 5.9,
+      "target_price": 8.85,
+      "stop": -2.88,
+      "target": 34.68,
+      "tp_stage": 1,
+      "detail": {
+        "opened_at": "2026-12-16T15:36:18+00:00",
+        "closed_at": "2026-12-17T16:19:24+00:00",
+        "planned": 5.94,
+        "fill": 5.9,
+        "fill_model": "live",
+        "slippage": -0.04,
+        "close_price": 6.55,
+        "legs": [],
+        "max_profit": null,
+        "stop_at": -2.88,
+        "target_at": 34.68,
+        "exit_dte": null,
+        "hold_until": "2026-12-23",
+        "width": null,
+        "orig_qty": 20,
+        "banked": 4.8,
+        "underlying": null,
+        "value_now": null,
+        "why": "Gapped up 6% at the open. Broke the 5.86 opening-range high, above VWAP 5.86, volume pace 2.8x. Stop 5.48 under the range low (8% risk), target 6.86 (2R), out by 2026-12-23.",
+        "technicals": "Bullish 3 pts: RSI (60); MACD histogram (+0.135 (rising)); Volume confirmation (up day on 2.8x volume)",
+        "liquidity": "volume pace 2.8x normal, stock bid/ask 0.17%",
+        "pop": null,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "1 of 2 momentum stocks slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$9 vs $24 cap (5%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "Next earnings 2027-02-25"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "Gapped up 6% at the open. Broke the 5.86 opening-range high, above VWAP 5.86, volume pace 2.8x. Stop 5.48 under the range low (8% risk), target 6.86 (2R), out by 2026-12-23."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "3 pts. Bullish 3 pts: RSI (60); MACD histogram (+0.135 (rising)); Volume confirmation (up day on 2.8x volume)"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "volume pace 2.8x normal, stock bid/ask 0.17%"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$100 at risk after this trade vs $286 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-16T15:36:18+00:00",
+        "ta_score": 3,
+        "events": [
+          {
+            "at": "2026-12-17T16:19:24+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (paused): FLNC x12 shares sold at the bid $6.55, +13"
+          },
+          {
+            "at": "2026-12-17T16:19:24+00:00",
+            "agent": "Risk and journal",
+            "text": "FLNC x12 shares: its strategy is paused, closing it."
+          },
+          {
+            "at": "2026-12-17T15:24:23+00:00",
+            "agent": "Risk and journal",
+            "text": "Restored FLNC x12 shares ladder stop 5.90"
+          },
+          {
+            "at": "2026-12-17T14:40:40+00:00",
+            "agent": "Risk and journal",
+            "text": "Reset FLNC x12 shares stop to 5.66 (was too close to the fill)"
+          },
+          {
+            "at": "2026-12-17T14:39:29+00:00",
+            "agent": "Risk and journal",
+            "text": "TP1 hit on FLNC x20 shares: sold 8 (40%), stop up to $5.90."
+          },
+          {
+            "at": "2026-12-17T14:39:29+00:00",
+            "agent": "Risk and journal",
+            "text": "TP1: sold 8 of FLNC x20 shares at $6.50, +4.80"
+          },
+          {
+            "at": "2026-12-16T15:37:18+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill (live prices): FLNC x20 shares at $5.90 at the market"
+          },
+          {
+            "at": "2026-12-16T15:36:18+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: FLNC stock (momentum stocks)"
+          },
+          {
+            "at": "2026-12-16T15:36:18+00:00",
+            "agent": "Main agent",
+            "text": "Paper buy placed: FLNC x20 shares at $5.94"
+          }
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "ticker": "IWM",
+      "label": "IWM 274/275 bear call",
+      "closed_at": "2026-12-17T16:19:23+00:00",
+      "realized": -16.0,
+      "exit_reason": "paused",
+      "credit": 0.18,
+      "debit": 0.34,
+      "mode": "paper",
+      "sleeve": "credit",
+      "structure": "bear_call",
+      "kind": "credit",
+      "qty": 1,
+      "shares": null,
+      "max_loss": 82.0,
+      "expiration": "2027-01-22",
+      "stop_price": null,
+      "target_price": null,
+      "stop": -41.0,
+      "target": 9.0,
+      "tp_stage": 0,
+      "detail": {
+        "opened_at": "2026-12-14T17:27:46+00:00",
+        "closed_at": "2026-12-17T16:19:23+00:00",
+        "planned": 0.27,
+        "fill": 0.18,
+        "fill_model": null,
+        "slippage": 0.09,
+        "close_price": 0.34,
+        "legs": [
+          {
+            "occ": "IWM270122C00274000",
+            "type": "call",
+            "strike": 274.0,
+            "side": "short"
+          },
+          {
+            "occ": "IWM270122C00275000",
+            "type": "call",
+            "strike": 275.0,
+            "side": "long"
+          }
+        ],
+        "max_profit": 18.0,
+        "stop_at": -41.0,
+        "target_at": 9.0,
+        "exit_dte": 21,
+        "hold_until": null,
+        "width": 1.0,
+        "orig_qty": 1,
+        "banked": 0.0,
+        "underlying": null,
+        "value_now": null,
+        "why": "Bearish trend. Short 274 call sits above HTF resistance 268.96 and at least 0.6x the 7.0% expected move away.",
+        "technicals": "Bearish 5 pts: Trend (20/50-day) (price 262.47, 20d 269.56, 50d 274.58); Long-term (200-day) (below 280.13); RSI (38); MACD histogram (-0.784 (falling)); Market structure (lower highs and lower lows)",
+        "liquidity": "274C OI 269 vol 65 2.30/2.35; 275C OI 220 vol 149 2.03/2.09; stock volume 0.4x normal",
+        "pop": 0.75,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 2 credit spreads slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$79 vs $100 cap (20%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "ETF, no earnings"
+          },
+          {
+            "check": "5. Beyond HTF level and expected-move buffer",
+            "passed": true,
+            "detail": "Bearish trend. Short 274 call sits above HTF resistance 268.96 and at least 0.6x the 7.0% expected move away."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "5 pts. Bearish 5 pts: Trend (20/50-day) (price 262.47, 20d 269.56, 50d 274.58); Long-term (200-day) (below 280.13); RSI (38); MACD histogram (-0.784 (falling)); Market structure (lower highs and lower lows)"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "274C OI 269 vol 65 2.30/2.35; 275C OI 220 vol 149 2.03/2.09; stock volume 0.4x normal"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$79 at risk after this trade vs $300 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-14T17:27:46+00:00",
+        "ta_score": 5,
+        "events": [
+          {
+            "at": "2026-12-17T16:19:23+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (paused): IWM 274/275 bear call bought back at the ask $0.34, -16"
+          },
+          {
+            "at": "2026-12-17T16:19:22+00:00",
+            "agent": "Risk and journal",
+            "text": "IWM 274/275 bear call: its strategy is paused, closing it."
+          },
+          {
+            "at": "2026-12-14T19:55:20+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill: IWM 274/275 bear call at $0.18"
+          },
+          {
+            "at": "2026-12-14T17:27:46+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: IWM bear call (credit spreads)"
+          },
+          {
+            "at": "2026-12-14T17:27:46+00:00",
+            "agent": "Main agent",
+            "text": "Paper order placed: IWM 274/275 bear call at $0.27 credit"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ticker": "POWW",
+      "label": "POWW x41 shares",
+      "closed_at": "2026-12-17T16:19:23+00:00",
+      "realized": -1.64,
+      "exit_reason": "paused",
+      "credit": 2.94,
+      "debit": 2.9,
+      "mode": "paper",
+      "sleeve": "momentum",
+      "structure": "stock",
+      "kind": "stock",
+      "qty": 41,
+      "shares": 41,
+      "max_loss": 9.02,
+      "expiration": "2026-12-22",
+      "stop_price": 2.72,
+      "target_price": 4.41,
+      "stop": -9.02,
+      "target": 18.04,
+      "tp_stage": 0,
+      "detail": {
+        "opened_at": "2026-12-15T18:45:48+00:00",
+        "closed_at": "2026-12-17T16:19:23+00:00",
+        "planned": 2.94,
+        "fill": 2.94,
+        "fill_model": "repriced",
+        "slippage": 0.0,
+        "close_price": 2.9,
+        "legs": [],
+        "max_profit": null,
+        "stop_at": -9.02,
+        "target_at": 18.04,
+        "exit_dte": null,
+        "hold_until": "2026-12-22",
+        "width": null,
+        "orig_qty": 41,
+        "banked": 0.0,
+        "underlying": null,
+        "value_now": null,
+        "why": "Up 5% on 3.5x volume, closed near the high and above its 20-day average. Stop 2.72 (7% risk), target 3.38 (2R), out by 2026-12-22.",
+        "technicals": "Bullish 3 pts: RSI (65); Volume confirmation (up day on 3.5x volume); Candle (bullish engulfing)",
+        "liquidity": "3.5x normal volume, $7.6M traded, stock bid/ask 0.34%",
+        "pop": null,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "1 of 2 momentum stocks slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$9 vs $24 cap (5%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "Next earnings 2027-02-09"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "Up 5% on 3.5x volume, closed near the high and above its 20-day average. Stop 2.72 (7% risk), target 3.38 (2R), out by 2026-12-22."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "3 pts. Bullish 3 pts: RSI (65); Volume confirmation (up day on 3.5x volume); Candle (bullish engulfing)"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "3.5x normal volume, $7.6M traded, stock bid/ask 0.34%"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$92 at risk after this trade vs $293 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-15T18:45:47+00:00",
+        "ta_score": 3,
+        "events": [
+          {
+            "at": "2026-12-17T16:19:23+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (paused): POWW x41 shares sold at the bid $2.90, -2"
+          },
+          {
+            "at": "2026-12-17T16:19:23+00:00",
+            "agent": "Risk and journal",
+            "text": "POWW x41 shares: its strategy is paused, closing it."
+          },
+          {
+            "at": "2026-12-16T15:29:18+00:00",
+            "agent": "Risk and journal",
+            "text": "POWW x41 shares: back to its planned stop 2.72 and target 3.38"
+          },
+          {
+            "at": "2026-12-16T15:25:19+00:00",
+            "agent": "Risk and journal",
+            "text": "Re-priced POWW x41 shares to its live-price entry $2.94 (the sandbox had filled it on delayed prices)"
+          },
+          {
+            "at": "2026-12-15T18:50:23+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill: POWW x41 shares at $2.87"
+          },
+          {
+            "at": "2026-12-15T18:45:48+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: POWW stock (momentum stocks)"
+          },
+          {
+            "at": "2026-12-15T18:45:48+00:00",
+            "agent": "Main agent",
+            "text": "Paper buy placed: POWW x41 shares at $2.94"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "ticker": "SPY",
+      "label": "SPY 694/695 bull call",
+      "closed_at": "2026-12-16T18:46:18+00:00",
+      "realized": 20.0,
+      "exit_reason": "target",
+      "credit": 0.37,
+      "debit": 0.57,
+      "mode": "paper",
+      "sleeve": "zerodte",
+      "structure": "bull_call",
+      "kind": "debit",
+      "qty": 1,
+      "shares": null,
+      "max_loss": 37.0,
+      "expiration": "2026-12-16",
+      "stop_price": null,
+      "target_price": null,
+      "stop": -18.5,
+      "target": 18.5,
+      "tp_stage": null,
+      "detail": {
+        "opened_at": "2026-12-16T17:04:20+00:00",
+        "closed_at": "2026-12-16T18:46:18+00:00",
+        "planned": 0.37,
+        "fill": 0.37,
+        "fill_model": "live",
+        "slippage": 0.0,
+        "close_price": 0.57,
+        "legs": [
+          {
+            "occ": "SPY261216C00694000",
+            "type": "call",
+            "strike": 694.0,
+            "side": "long"
+          },
+          {
+            "occ": "SPY261216C00695000",
+            "type": "call",
+            "strike": 695.0,
+            "side": "short"
+          }
+        ],
+        "max_profit": 63.0,
+        "stop_at": -18.5,
+        "target_at": 18.5,
+        "exit_dte": -1,
+        "hold_until": null,
+        "width": 1.0,
+        "orig_qty": null,
+        "banked": null,
+        "underlying": null,
+        "value_now": null,
+        "why": "SPY 693.15 broke its opening range high 692.39 and is above VWAP. Buy the 694 call, sell the 695, expiring today. +50% / -50% of the debit, out by 3:30 PM.",
+        "technicals": "Broke the 30-min range high 692.39, above VWAP 690.62, daily trend mixed",
+        "liquidity": "694C OI 2663 vol 149247 1.22/1.23; 695C OI 5869 vol 198546 0.85/0.86",
+        "pop": 0.16,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 1 0dte slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$37 vs $46 cap (10%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "ETF, no earnings"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "SPY 693.15 broke its opening range high 692.39 and is above VWAP. Buy the 694 call, sell the 695, expiring today. +50% / -50% of the debit, out by 3:30 PM."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "None pts. Broke the 30-min range high 692.39, above VWAP 690.62, daily trend mixed"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "694C OI 2663 vol 149247 1.22/1.23; 695C OI 5869 vol 198546 0.85/0.86"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$137 at risk after this trade vs $274 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-16T17:04:20+00:00",
+        "ta_score": null,
+        "events": [
+          {
+            "at": "2026-12-16T18:46:18+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (target): SPY 694/695 bull call sold at the bid $0.57, +20"
+          },
+          {
+            "at": "2026-12-16T18:46:17+00:00",
+            "agent": "Risk and journal",
+            "text": "TARGET HIT on SPY 694/695 bull call: +$20. Close to lock it in."
+          },
+          {
+            "at": "2026-12-16T17:06:19+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill (live prices): SPY 694/695 bull call at $0.37 at the limit"
+          },
+          {
+            "at": "2026-12-16T17:04:20+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: SPY bull call (0dte)"
+          },
+          {
+            "at": "2026-12-16T17:04:20+00:00",
+            "agent": "Main agent",
+            "text": "Paper order placed: SPY 694/695 bull call at $0.37 debit"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "ticker": "QQQ",
+      "label": "QQQ 630/629 bear put",
+      "closed_at": "2026-12-16T17:04:18+00:00",
+      "realized": -21.0,
+      "exit_reason": "stop",
+      "credit": 0.37,
+      "debit": 0.16,
+      "mode": "paper",
+      "sleeve": "zerodte",
+      "structure": "bear_put",
+      "kind": "debit",
+      "qty": 1,
+      "shares": null,
+      "max_loss": 37.0,
+      "expiration": "2026-12-16",
+      "stop_price": null,
+      "target_price": null,
+      "stop": -18.5,
+      "target": 18.5,
+      "tp_stage": null,
+      "detail": {
+        "opened_at": "2026-12-16T16:03:23+00:00",
+        "closed_at": "2026-12-16T17:04:18+00:00",
+        "planned": 0.37,
+        "fill": 0.37,
+        "fill_model": "live",
+        "slippage": 0.0,
+        "close_price": 0.16,
+        "legs": [
+          {
+            "occ": "QQQ261216P00630000",
+            "type": "put",
+            "strike": 630.0,
+            "side": "long"
+          },
+          {
+            "occ": "QQQ261216P00629000",
+            "type": "put",
+            "strike": 629.0,
+            "side": "short"
+          }
+        ],
+        "max_profit": 63.0,
+        "stop_at": -18.5,
+        "target_at": 18.5,
+        "exit_dte": -1,
+        "hold_until": null,
+        "width": 1.0,
+        "orig_qty": null,
+        "banked": null,
+        "underlying": null,
+        "value_now": null,
+        "why": "QQQ 630.47 broke its opening range low 630.62 and is below VWAP. Buy the 630 put, sell the 629, expiring today. +50% / -50% of the debit, out by 3:30 PM.",
+        "technicals": "Broke the 30-min range low 630.62, below VWAP 633.84, daily trend mixed",
+        "liquidity": "630P OI 4713 vol 156993 2.15/2.16; 629P OI 2632 vol 68721 1.78/1.79",
+        "pop": 0.4,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 1 0dte slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$37 vs $48 cap (10%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "ETF, no earnings"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "QQQ 630.47 broke its opening range low 630.62 and is below VWAP. Buy the 630 put, sell the 629, expiring today. +50% / -50% of the debit, out by 3:30 PM."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "None pts. Broke the 30-min range low 630.62, below VWAP 633.84, daily trend mixed"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "630P OI 4713 vol 156993 2.15/2.16; 629P OI 2632 vol 68721 1.78/1.79"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$137 at risk after this trade vs $286 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-16T16:03:22+00:00",
+        "ta_score": null,
+        "events": [
+          {
+            "at": "2026-12-16T17:04:18+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (stop): QQQ 630/629 bear put sold at the bid $0.16, -21"
+          },
+          {
+            "at": "2026-12-16T17:04:18+00:00",
+            "agent": "Risk and journal",
+            "text": "STOP HIT on QQQ 630/629 bear put: P&L $-20 vs stop $-18. Close it."
+          },
+          {
+            "at": "2026-12-16T16:20:23+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill (live prices): QQQ 630/629 bear put at $0.37 at the limit"
+          },
+          {
+            "at": "2026-12-16T16:03:23+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: QQQ bear put (0dte)"
+          },
+          {
+            "at": "2026-12-16T16:03:23+00:00",
+            "agent": "Main agent",
+            "text": "Paper order placed: QQQ 630/629 bear put at $0.37 debit"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ticker": "ATPC",
+      "label": "ATPC x76 shares",
+      "closed_at": "2026-12-16T15:36:16+00:00",
+      "realized": -12.92,
+      "exit_reason": "stop",
+      "credit": 1.6,
+      "debit": 1.43,
+      "mode": "paper",
+      "sleeve": "momentum",
+      "structure": "stock",
+      "kind": "stock",
+      "qty": 76,
+      "shares": 76,
+      "max_loss": 12.16,
+      "expiration": "2026-12-22",
+      "stop_price": 1.44,
+      "target_price": 1.92,
+      "stop": -12.16,
+      "target": 24.32,
+      "tp_stage": null,
+      "detail": {
+        "opened_at": "2026-12-15T18:35:25+00:00",
+        "closed_at": "2026-12-16T15:36:16+00:00",
+        "planned": 1.6,
+        "fill": 1.6,
+        "fill_model": "repriced",
+        "slippage": 0.0,
+        "close_price": 1.43,
+        "legs": [],
+        "max_profit": null,
+        "stop_at": -12.16,
+        "target_at": 24.32,
+        "exit_dte": null,
+        "hold_until": "2026-12-22",
+        "width": null,
+        "orig_qty": null,
+        "banked": null,
+        "underlying": null,
+        "value_now": null,
+        "why": "Up 36% on 1140.0x volume, closed near the high and above its 20-day average. Stop 1.44 (10% risk), target 1.92 (2R), out by 2026-12-22.",
+        "technicals": "Bullish 3 pts: RSI (62); MACD histogram (+0.040 (rising)); Market structure (higher highs and higher lows); Volume confirmation (up day on 1140.0x volume). Against: Extension",
+        "liquidity": "1140.0x normal volume, $56.5M traded, stock bid/ask 0.63%",
+        "pop": null,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 2 momentum stocks slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$12 vs $24 cap (5%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "Next earnings 2027-02-24"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "Up 36% on 1140.0x volume, closed near the high and above its 20-day average. Stop 1.44 (10% risk), target 1.92 (2R), out by 2026-12-22."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "3 pts. Bullish 3 pts: RSI (62); MACD histogram (+0.040 (rising)); Market structure (higher highs and higher lows); Volume confirmation (up day on 1140.0x volume). Against: Extension"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "1140.0x normal volume, $56.5M traded, stock bid/ask 0.63%"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$94 at risk after this trade vs $293 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-15T18:35:24+00:00",
+        "ta_score": 3,
+        "events": [
+          {
+            "at": "2026-12-16T15:36:16+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close (stop): ATPC x76 shares sold at the bid $1.43, -13"
+          },
+          {
+            "at": "2026-12-16T15:36:15+00:00",
+            "agent": "Risk and journal",
+            "text": "STOP HIT on ATPC x76 shares: 1.43 at or under the 1.44 stop. Sell it."
+          },
+          {
+            "at": "2026-12-16T15:29:18+00:00",
+            "agent": "Risk and journal",
+            "text": "ATPC x76 shares: back to its planned stop 1.44 and target 1.92"
+          },
+          {
+            "at": "2026-12-16T15:25:19+00:00",
+            "agent": "Risk and journal",
+            "text": "Re-priced ATPC x76 shares to its live-price entry $1.60 (the sandbox had filled it on delayed prices)"
+          },
+          {
+            "at": "2026-12-15T18:55:19+00:00",
+            "agent": "Risk and journal",
+            "text": "Reset ATPC x76 shares stop to 1.30 (was too close to the fill)"
+          },
+          {
+            "at": "2026-12-15T18:40:21+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill: ATPC x76 shares at $1.45"
+          },
+          {
+            "at": "2026-12-15T18:35:25+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: ATPC stock (momentum stocks)"
+          },
+          {
+            "at": "2026-12-15T18:35:25+00:00",
+            "agent": "Main agent",
+            "text": "Paper buy placed: ATPC x76 shares at $1.60"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ticker": "SPY",
+      "label": "SPY 693/694 bull call",
+      "closed_at": "2026-12-16T15:25:20+00:00",
+      "realized": 2.0,
+      "exit_reason": "target",
+      "credit": 0.43,
+      "debit": 0.45,
+      "mode": "paper",
+      "sleeve": "zerodte",
+      "structure": "bull_call",
+      "kind": "debit",
+      "qty": 1,
+      "shares": null,
+      "max_loss": 43.0,
+      "expiration": "2026-12-16",
+      "stop_price": null,
+      "target_price": null,
+      "stop": -21.5,
+      "target": 21.5,
+      "tp_stage": null,
+      "detail": {
+        "opened_at": "2026-12-16T15:18:19+00:00",
+        "closed_at": "2026-12-16T15:25:20+00:00",
+        "planned": 0.43,
+        "fill": 0.43,
+        "fill_model": "repriced",
+        "slippage": 0.0,
+        "close_price": 0.45,
+        "legs": [
+          {
+            "occ": "SPY261216C00693000",
+            "type": "call",
+            "strike": 693.0,
+            "side": "long"
+          },
+          {
+            "occ": "SPY261216C00694000",
+            "type": "call",
+            "strike": 694.0,
+            "side": "short"
+          }
+        ],
+        "max_profit": 57.0,
+        "stop_at": -21.5,
+        "target_at": 21.5,
+        "exit_dte": -1,
+        "hold_until": null,
+        "width": 1.0,
+        "orig_qty": null,
+        "banked": null,
+        "underlying": null,
+        "value_now": null,
+        "why": "SPY 692.57 broke its opening range high 692.39 and is above VWAP. Buy the 693 call, sell the 694, expiring today. +50% / -50% of the debit, out by 3:30 PM.",
+        "technicals": "Broke the 30-min range high 692.39, above VWAP 690.68, daily trend mixed",
+        "liquidity": "693C OI 3061 vol 69832 1.84/1.85; 694C OI 2663 vol 47938 1.41/1.42",
+        "pop": 0.2,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 1 0dte slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$43 vs $49 cap (10%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "ETF, no earnings"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "SPY 692.57 broke its opening range high 692.39 and is above VWAP. Buy the 693 call, sell the 694, expiring today. +50% / -50% of the debit, out by 3:30 PM."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "None pts. Broke the 30-min range high 692.39, above VWAP 690.68, daily trend mixed"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "693C OI 3061 vol 69832 1.84/1.85; 694C OI 2663 vol 47938 1.41/1.42"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$143 at risk after this trade vs $293 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-16T15:18:19+00:00",
+        "ta_score": null,
+        "events": [
+          {
+            "at": "2026-12-16T15:25:20+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close settled: SPY 693/694 bull call at $0.45, +2"
+          },
+          {
+            "at": "2026-12-16T15:25:19+00:00",
+            "agent": "Risk and journal",
+            "text": "Re-priced SPY 693/694 bull call to its live-price entry $0.43 (the sandbox had filled it on delayed prices)"
+          },
+          {
+            "at": "2026-12-16T15:19:16+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close sent for SPY 693/694 bull call (target) at $0.45 credit"
+          },
+          {
+            "at": "2026-12-16T15:19:16+00:00",
+            "agent": "Risk and journal",
+            "text": "TARGET HIT on SPY 693/694 bull call: +$21. Close to lock it in."
+          },
+          {
+            "at": "2026-12-16T15:19:14+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill: SPY 693/694 bull call at $0.24"
+          },
+          {
+            "at": "2026-12-16T15:18:19+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: SPY bull call (0dte)"
+          },
+          {
+            "at": "2026-12-16T15:18:19+00:00",
+            "agent": "Main agent",
+            "text": "Paper order placed: SPY 693/694 bull call at $0.43 debit"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ticker": "UCAR",
+      "label": "UCAR x37 shares",
+      "closed_at": "2026-12-15T16:00:35+00:00",
+      "realized": -12.21,
+      "exit_reason": "stop",
+      "credit": 3.335,
+      "debit": 3.005,
+      "mode": "paper",
+      "sleeve": "momentum",
+      "structure": "stock",
+      "kind": "stock",
+      "qty": 37,
+      "shares": 37,
+      "max_loss": 11.29,
+      "expiration": "2026-12-22",
+      "stop_price": 3.03,
+      "target_price": 4.05,
+      "stop": -11.29,
+      "target": 26.45,
+      "tp_stage": null,
+      "detail": {
+        "opened_at": "2026-12-15T15:40:35+00:00",
+        "closed_at": "2026-12-15T16:00:35+00:00",
+        "planned": 3.37,
+        "fill": 3.335,
+        "fill_model": null,
+        "slippage": -0.04,
+        "close_price": 3.005,
+        "legs": [],
+        "max_profit": null,
+        "stop_at": -11.29,
+        "target_at": 26.45,
+        "exit_dte": null,
+        "hold_until": "2026-12-22",
+        "width": null,
+        "orig_qty": null,
+        "banked": null,
+        "underlying": null,
+        "value_now": null,
+        "why": "Up 17% on 391.7x volume, closed near the high and above its 20-day average. Stop 3.03 (10% risk), target 4.05 (2R), out by 2026-12-22.",
+        "technicals": "Bullish 3 pts: RSI (55); MACD histogram (+0.005 (rising)); Volume confirmation (up day on 391.7x volume)",
+        "liquidity": "391.7x normal volume, $17.4M traded, stock bid/ask 0.9%",
+        "pop": null,
+        "signal": null,
+        "gate": [
+          {
+            "check": "1. Open slot",
+            "passed": true,
+            "detail": "0 of 2 momentum stocks slots used"
+          },
+          {
+            "check": "2. Max loss under cap",
+            "passed": true,
+            "detail": "$13 vs $25 cap (5%)"
+          },
+          {
+            "check": "3. Not correlated",
+            "passed": true,
+            "detail": "Different sector or direction from open positions"
+          },
+          {
+            "check": "4. No earnings before exit",
+            "passed": true,
+            "detail": "Next earnings 2027-02-24"
+          },
+          {
+            "check": "5. Setup rules",
+            "passed": true,
+            "detail": "Up 17% on 391.7x volume, closed near the high and above its 20-day average. Stop 3.03 (10% risk), target 4.05 (2R), out by 2026-12-22."
+          },
+          {
+            "check": "5b. Technical confluence",
+            "passed": true,
+            "detail": "3 pts. Bullish 3 pts: RSI (55); MACD histogram (+0.005 (rising)); Volume confirmation (up day on 391.7x volume)"
+          },
+          {
+            "check": "6. Volume and bid/ask",
+            "passed": true,
+            "detail": "391.7x normal volume, $17.4M traded, stock bid/ask 0.9%"
+          },
+          {
+            "check": "7. Total account risk",
+            "passed": true,
+            "detail": "$95 at risk after this trade vs $300 limit (60%)"
+          }
+        ],
+        "ticket_at": "2026-12-15T15:40:35+00:00",
+        "ta_score": 3,
+        "events": [
+          {
+            "at": "2026-12-15T16:00:35+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close filled: UCAR x37 shares for -12"
+          },
+          {
+            "at": "2026-12-15T15:55:21+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper close sent for UCAR x37 shares (stop) at market"
+          },
+          {
+            "at": "2026-12-15T15:55:21+00:00",
+            "agent": "Risk and journal",
+            "text": "STOP HIT on UCAR x37 shares: 3.00 at or under the 3.03 stop. Sell it."
+          },
+          {
+            "at": "2026-12-15T15:45:29+00:00",
+            "agent": "Risk and journal",
+            "text": "Paper fill: UCAR x37 shares at $3.33"
+          },
+          {
+            "at": "2026-12-15T15:40:35+00:00",
+            "agent": "Main agent",
+            "text": "Live scan placed a paper order: UCAR stock (momentum stocks)"
+          },
+          {
+            "at": "2026-12-15T15:40:35+00:00",
+            "agent": "Main agent",
+            "text": "Paper buy placed: UCAR x37 shares at $3.37"
+          }
+        ]
+      }
+    }
+  ],
+  "equity_curve": [
+    {
+      "date": "2026-12-11",
+      "equity": 500.0,
+      "realized": 0.0,
+      "open_pnl": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 492.5,
+      "realized": 0.0,
+      "open_pnl": -7.5
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 499.17,
+      "realized": -12.21,
+      "open_pnl": 11.38
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 477.15,
+      "realized": -24.130000000000003,
+      "open_pnl": 1.28
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 524.83,
+      "realized": 25.83,
+      "open_pnl": -1.0
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 525.33,
+      "realized": 25.83,
+      "open_pnl": -0.5
+    },
+    {
+      "date": "2026-12-19",
+      "equity": 525.33,
+      "realized": 25.83,
+      "open_pnl": -0.5
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-18T21:15:28+00:00",
+      "agent": "Telegram",
+      "text": "After-close review sent"
+    },
+    {
+      "at": "2026-12-18T21:15:28+00:00",
+      "agent": "Main agent",
+      "text": "No ticket passed every check today"
+    },
+    {
+      "at": "2026-12-18T21:15:28+00:00",
+      "agent": "Scanner",
+      "text": "Scanned 22 option tickers (5 credit-ready, 4 blocked) and swept 4922 stocks for volume spikes (2 found)"
+    },
+    {
+      "at": "2026-12-18T20:59:21+00:00",
+      "agent": "Main agent",
+      "text": "Paper order for SPY 720/721 bull call expired unfilled, slot freed"
+    },
+    {
+      "at": "2026-12-18T16:55:48+00:00",
+      "agent": "Risk and journal",
+      "text": "Lunch check: no stops or targets hit"
+    },
+    {
+      "at": "2026-12-18T15:20:35+00:00",
+      "agent": "Scanner",
+      "text": "Live scan: 1 new setup(s)"
+    },
+    {
+      "at": "2026-12-18T15:20:35+00:00",
+      "agent": "Main agent",
+      "text": "Live scan placed a paper order: SPY bull call (spy/qqq orb)"
+    },
+    {
+      "at": "2026-12-18T15:20:35+00:00",
+      "agent": "Main agent",
+      "text": "Paper order placed: SPY 720/721 bull call at $0.45 debit"
+    },
+    {
+      "at": "2026-12-18T14:45:51+00:00",
+      "agent": "Scanner",
+      "text": "Live scanning: full scan every 5 minutes, positions every minute"
+    },
+    {
+      "at": "2026-12-18T13:30:31+00:00",
+      "agent": "Telegram",
+      "text": "Pre-market brief sent"
+    },
+    {
+      "at": "2026-12-17T21:15:28+00:00",
+      "agent": "Telegram",
+      "text": "After-close review sent"
+    },
+    {
+      "at": "2026-12-17T21:15:27+00:00",
+      "agent": "Main agent",
+      "text": "No ticket passed every check today"
+    },
+    {
+      "at": "2026-12-17T21:15:27+00:00",
+      "agent": "Scanner",
+      "text": "Scanned 22 option tickers (7 credit-ready, 4 blocked) and swept 4922 stocks for volume spikes (2 found)"
+    },
+    {
+      "at": "2026-12-17T20:39:22+00:00",
+      "agent": "Risk and journal",
+      "text": "Paper fill (live prices): IWM 275/276 bear call at $0.23 at the limit"
+    },
+    {
+      "at": "2026-12-17T20:36:19+00:00",
+      "agent": "Scanner",
+      "text": "Live scan: 1 new setup(s)"
+    },
+    {
+      "at": "2026-12-17T20:36:19+00:00",
+      "agent": "Main agent",
+      "text": "Live scan placed a paper order: IWM bear call (bear call spreads)"
+    },
+    {
+      "at": "2026-12-17T20:36:19+00:00",
+      "agent": "Main agent",
+      "text": "Paper order placed: IWM 275/276 bear call at $0.23 credit"
+    },
+    {
+      "at": "2026-12-17T20:31:34+00:00",
+      "agent": "Scanner",
+      "text": "Live scan: 1 new setup(s)"
+    },
+    {
+      "at": "2026-12-17T19:43:17+00:00",
+      "agent": "Risk and journal",
+      "text": "Paper close (target): SPY 712/713 bull call sold at the bid $0.95, +55"
+    },
+    {
+      "at": "2026-12-17T19:43:16+00:00",
+      "agent": "Risk and journal",
+      "text": "TARGET HIT on SPY 712/713 bull call: +$58. Close to lock it in."
+    },
+    {
+      "at": "2026-12-17T16:55:28+00:00",
+      "agent": "Risk and journal",
+      "text": "Lunch check: no stops or targets hit"
+    },
+    {
+      "at": "2026-12-17T16:19:24+00:00",
+      "agent": "Risk and journal",
+      "text": "Paper close (paused): FLNC x12 shares sold at the bid $6.55, +13"
+    },
+    {
+      "at": "2026-12-17T16:19:24+00:00",
+      "agent": "Risk and journal",
+      "text": "FLNC x12 shares: its strategy is paused, closing it."
+    },
+    {
+      "at": "2026-12-17T16:19:23+00:00",
+      "agent": "Risk and journal",
+      "text": "Paper close (paused): POWW x41 shares sold at the bid $2.90, -2"
+    },
+    {
+      "at": "2026-12-17T16:19:23+00:00",
+      "agent": "Risk and journal",
+      "text": "POWW x41 shares: its strategy is paused, closing it."
+    }
+  ]
+}
