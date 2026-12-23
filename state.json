@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:45-05:00",
+  "updated": "2026-12-23T15:55-05:00",
   "slot": "check",
   "mode": "paper",
   "data_feed": "live",
@@ -20,8 +20,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 611.52,
-  "open_pnl": 4.0,
-  "equity": 615.52,
+  "open_pnl": 4.5,
+  "equity": 616.02,
   "at_risk": 77.0,
   "positions": [
     {
@@ -43,7 +43,7 @@
       "target": 11.5,
       "stop_price": null,
       "target_price": null,
-      "pnl": 4.0,
+      "pnl": 4.5,
       "distance_pct": 3.1,
       "tp_stage": 1,
       "orig_qty": 1,
@@ -80,8 +80,8 @@
         "width": 1.0,
         "orig_qty": 1,
         "banked": 0.0,
-        "underlying": 266.63,
-        "value_now": 0.19,
+        "underlying": 266.66,
+        "value_now": 0.185,
         "why": "IWM 264.62: 2-day RSI 100 (overbought) below the 200-day average 280.03. Sell the 275 call, buy the 276, 2027-01-15 (29 days) for $0.23. Take profit at 50% of the credit, stop at a loss equal to the credit, out by 2027-01-07 or 7 days to expiration.",
         "technicals": "2-day RSI 100 (overbought) below the 200-day average 280.03",
         "liquidity": "275C OI 26553 vol 2531 1.70/1.73; 276C OI 732 vol 197 1.47/1.50",
@@ -200,7 +200,7 @@
       "max_positions": 1,
       "at_risk": 77.0,
       "active": true,
-      "open_pnl": 4.0,
+      "open_pnl": 4.5,
       "stats": {
         "trades": 0,
         "win_rate": null,
@@ -4364,6 +4364,46 @@
       [
         "15:45",
         615.52
+      ],
+      [
+        "15:46",
+        616.02
+      ],
+      [
+        "15:47",
+        616.52
+      ],
+      [
+        "15:48",
+        616.52
+      ],
+      [
+        "15:49",
+        616.02
+      ],
+      [
+        "15:50",
+        616.52
+      ],
+      [
+        "15:51",
+        616.02
+      ],
+      [
+        "15:52",
+        615.52
+      ],
+      [
+        "15:53",
+        616.02
+      ],
+      [
+        "15:54",
+        616.02
+      ],
+      [
+        "15:55",
+        616.02
       ]
     ]
   },
@@ -5994,6 +6034,46 @@
         [
           "15:45",
           4.0
+        ],
+        [
+          "15:46",
+          4.5
+        ],
+        [
+          "15:47",
+          5.0
+        ],
+        [
+          "15:48",
+          5.0
+        ],
+        [
+          "15:49",
+          4.5
+        ],
+        [
+          "15:50",
+          5.0
+        ],
+        [
+          "15:51",
+          4.5
+        ],
+        [
+          "15:52",
+          4.0
+        ],
+        [
+          "15:53",
+          4.5
+        ],
+        [
+          "15:54",
+          4.5
+        ],
+        [
+          "15:55",
+          4.5
         ]
       ]
     }
