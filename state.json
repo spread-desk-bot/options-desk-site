@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:33-05:00",
+  "updated": "2026-12-23T09:44-05:00",
   "slot": "check",
   "mode": "paper",
   "data_feed": "live",
@@ -20,8 +20,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 525.83,
-  "open_pnl": 3.5,
-  "equity": 529.33,
+  "open_pnl": 2.5,
+  "equity": 528.33,
   "at_risk": 77.0,
   "positions": [
     {
@@ -43,8 +43,8 @@
       "target": 11.5,
       "stop_price": null,
       "target_price": null,
-      "pnl": 3.5,
-      "distance_pct": 3.3,
+      "pnl": 2.5,
+      "distance_pct": 3.2,
       "tp_stage": 1,
       "orig_qty": 1,
       "banked": 0,
@@ -80,8 +80,8 @@
         "width": 1.0,
         "orig_qty": 1,
         "banked": 0.0,
-        "underlying": 266.23,
-        "value_now": 0.195,
+        "underlying": 266.43,
+        "value_now": 0.205,
         "why": "IWM 264.62: 2-day RSI 100 (overbought) below the 200-day average 280.03. Sell the 275 call, buy the 276, 2027-01-15 (29 days) for $0.23. Take profit at 50% of the credit, stop at a loss equal to the credit, out by 2027-01-07 or 7 days to expiration.",
         "technicals": "2-day RSI 100 (overbought) below the 200-day average 280.03",
         "liquidity": "275C OI 26553 vol 2531 1.70/1.73; 276C OI 732 vol 197 1.47/1.50",
@@ -200,7 +200,7 @@
       "max_positions": 1,
       "at_risk": 77.0,
       "active": true,
-      "open_pnl": 3.5,
+      "open_pnl": 2.5,
       "stats": {
         "trades": 0,
         "win_rate": null,
@@ -2778,6 +2778,50 @@
       [
         "09:33",
         529.33
+      ],
+      [
+        "09:34",
+        529.33
+      ],
+      [
+        "09:35",
+        529.33
+      ],
+      [
+        "09:36",
+        529.83
+      ],
+      [
+        "09:37",
+        529.33
+      ],
+      [
+        "09:38",
+        529.33
+      ],
+      [
+        "09:39",
+        529.33
+      ],
+      [
+        "09:40",
+        529.33
+      ],
+      [
+        "09:41",
+        528.83
+      ],
+      [
+        "09:42",
+        529.33
+      ],
+      [
+        "09:43",
+        528.83
+      ],
+      [
+        "09:44",
+        528.33
       ]
     ]
   },
@@ -2928,6 +2972,50 @@
         [
           "09:33",
           3.5
+        ],
+        [
+          "09:34",
+          3.5
+        ],
+        [
+          "09:35",
+          3.5
+        ],
+        [
+          "09:36",
+          4.0
+        ],
+        [
+          "09:37",
+          3.5
+        ],
+        [
+          "09:38",
+          3.5
+        ],
+        [
+          "09:39",
+          3.5
+        ],
+        [
+          "09:40",
+          3.5
+        ],
+        [
+          "09:41",
+          3.0
+        ],
+        [
+          "09:42",
+          3.5
+        ],
+        [
+          "09:43",
+          3.0
+        ],
+        [
+          "09:44",
+          2.5
         ]
       ]
     }
