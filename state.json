@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T10:20-05:00",
-  "slot": "scan",
+  "updated": "2026-12-28T10:23-05:00",
+  "slot": "fast",
   "mode": "paper",
   "data_feed": "live",
   "telegram": {
@@ -25,8 +25,8 @@
     "start_date": "2026-12-11"
   },
   "book_equity": 730.74,
-  "open_pnl": -8.0,
-  "equity": 722.74,
+  "open_pnl": -12.0,
+  "equity": 718.74,
   "at_risk": 102.0,
   "positions": [
     {
@@ -48,7 +48,7 @@
       "target": 93.1,
       "stop_price": null,
       "target_price": null,
-      "pnl": -8.0,
+      "pnl": -12.0,
       "distance_pct": null,
       "tp_stage": 0,
       "orig_qty": null,
@@ -85,8 +85,8 @@
         "width": 1.0,
         "orig_qty": null,
         "banked": null,
-        "underlying": 737.27,
-        "value_now": 0.47,
+        "underlying": 737.11,
+        "value_now": 0.45,
         "why": "SPY 737.50 broke its opening range high 737.34 with the 5-minute, 15-minute and daily trends all up. Buy the 737 call, sell the 738, expiring today. Stop at -30% of the debit, no profit cap, out by 3:30 PM.",
         "technicals": "5-min broke the opening range high 737.34, above VWAP 736.07; 15-min trend up; daily trend up",
         "liquidity": "737C OI 2179 vol 138705 1.34/1.35; 738C OI 4107 vol 116021 0.84/0.85",
@@ -311,7 +311,7 @@
       "max_positions": 2,
       "at_risk": 102.0,
       "active": true,
-      "open_pnl": -8.0,
+      "open_pnl": -12.0,
       "stats": {
         "trades": 8,
         "win_rate": 75.0,
@@ -2643,25 +2643,25 @@
   "zerodte": {
     "notes": {
       "SPY": "Already traded today",
-      "QQQ": "Broke up but the 15-minute trend is down"
+      "QQQ": "The 10:15 bar closed past the range but the price is back inside (676.06)"
     },
     "detail": {
       "QQQ": {
-        "price": 676.61,
+        "price": 676.06,
         "or_high": 676.45,
         "or_low": 672.19,
-        "vwap": 675.2094,
+        "vwap": 675.2216,
         "daily_close": 680.84,
         "daily_avg": 657.0285,
         "m15_close": 677.01,
         "m15_ema": 678.7042157726803,
-        "at": "10:20 AM"
+        "at": "10:23 AM"
       }
     },
     "date": "2026-12-28"
   },
   "shadow": {
-    "since": "2026-12-28",
+    "since": "2026-12-29",
     "totals": {
       "5m": {
         "trades": 0,
@@ -3028,6 +3028,18 @@
       [
         "10:20",
         722.74
+      ],
+      [
+        "10:21",
+        724.74
+      ],
+      [
+        "10:22",
+        720.74
+      ],
+      [
+        "10:23",
+        718.74
       ]
     ]
   },
@@ -3054,6 +3066,18 @@
         [
           "10:20",
           -8.0
+        ],
+        [
+          "10:21",
+          -6.0
+        ],
+        [
+          "10:22",
+          -10.0
+        ],
+        [
+          "10:23",
+          -12.0
         ]
       ]
     }
